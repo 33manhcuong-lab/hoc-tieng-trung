@@ -76,6 +76,7 @@ h2{font-size:1.05rem;font-weight:600;margin-bottom:14px}
 .extra-detail .hanviet{color:var(--accent);font-weight:600}
 .example-pin{font-size:.74rem;color:var(--accent);margin-top:2px}
 html.no-pinyin .pinyin,html.no-pinyin .quiz-pinyin,html.no-pinyin .example-pin{display:none}
+.quiz-pinyin-hidden{display:none!important}
 .emo{width:54px;height:54px;display:inline-block;filter:drop-shadow(0 6px 8px rgba(11,31,63,.18))}.emo-wrap{margin:10px 0 2px;text-align:center}.emo-txt{font-size:2.2rem;line-height:1}
 .mini{margin-top:10px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--glass2);color:var(--soft);font:500 .72rem "Be Vietnam Pro",sans-serif;cursor:pointer;transition:all .2s}
 .mini:hover,.mini.added{border-color:var(--primary);color:var(--primary)}
@@ -123,7 +124,6 @@ html.no-pinyin .pinyin,html.no-pinyin .quiz-pinyin,html.no-pinyin .example-pin{d
 .typing-prompt{font-size:.82rem;color:var(--soft);margin-bottom:8px}.typing-meaning{font-size:1.45rem;font-weight:600;margin-bottom:14px}
 .typing-input{width:100%;max-width:440px;padding:14px 16px;border-width:2px;font-size:1.2rem;text-align:center}
 .typing-input.good{border-color:var(--ok);background:var(--okbg);color:var(--ok)}.typing-input.bad{border-color:var(--bad)}
-.typing-answer{font-family:"Noto Serif SC",serif;font-size:1.9rem;min-height:42px;margin:10px 0}
 .typing-feedback{font-size:.88rem;min-height:24px;margin-bottom:12px;color:var(--soft)}
 .typing-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
 .typing-note{font-size:.78rem;color:var(--soft);margin-top:18px;line-height:1.7}
@@ -525,7 +525,6 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <div class="typing-meaning" id="typing-meaning">Đang tải từ vựng...</div>
     <input class="typing-input" id="typing-input" type="text" lang="zh" autocomplete="off"
       autocapitalize="off" spellcheck="false" placeholder="输入中文..." aria-label="Gõ từ tiếng Trung">
-    <div class="typing-answer" id="typing-answer" aria-live="polite"></div>
     <div class="typing-feedback" id="typing-feedback" aria-live="polite">Bật bộ gõ tiếng Trung (Pinyin) để nhập chữ Hán.</div>
     <div class="typing-actions">
       <button class="btn btn-outline" onclick="showTypingAnswer()" title="Phím tắt: Ctrl + Enter">Xem đáp án <kbd>Ctrl ↵</kbd></button>
@@ -690,7 +689,7 @@ function nextQ(){
   do{ qCurrent=qPool[Math.floor(Math.random()*qPool.length)]; }while(qPool.length>1&&qCurrent===prevQ);
   document.getElementById("q-hanzi").textContent=qCurrent.h;
   document.getElementById("q-pinyin").textContent=qCurrent.p;
-  document.getElementById("q-pinyin").style.visibility = quizPinyinVisible ? "" : "hidden";
+  document.getElementById("q-pinyin").classList.toggle("quiz-pinyin-hidden", !quizPinyinVisible);
   document.getElementById("q-lv").innerHTML=
     `<span style="background:${LV_COLORS[qCurrent.lvl]};color:#fff;padding:2px 10px;border-radius:10px;font-size:.72rem;font-weight:600">${lvName(qCurrent.lvl)}</span>`;
 
@@ -769,7 +768,6 @@ function nextTypingWord(){
   input.disabled = false;
   input.classList.remove("good","bad");
   document.getElementById("typing-meaning").textContent = typingCurrent.v;
-  document.getElementById("typing-answer").textContent = "";
   document.getElementById("typing-feedback").textContent = "Hãy nhập chữ Hán chính xác.";
   input.focus();
 }
@@ -795,9 +793,6 @@ function handleTypingInput(){
     goalTick();
     typingTotal++;
     updateTypingStats();
-    document.getElementById("typing-answer").innerHTML =
-      escapeHTML(typingCurrent.h) +
-      `<span style="font-family:'Be Vietnam Pro',sans-serif;font-size:1rem;color:var(--accent);margin-left:10px;font-weight:500;vertical-align:middle">${escapeHTML(typingCurrent.p)}</span>`;
     document.getElementById("typing-feedback").textContent = "✅ Chính xác! Đang chuyển sang từ tiếp theo...";
     typingAdvanceTimer = setTimeout(nextTypingWord, 650);
   } else {
@@ -825,9 +820,6 @@ function showTypingAnswer(){
   updateTypingStats();
   const input = document.getElementById("typing-input");
   input.disabled = true;
-  document.getElementById("typing-answer").innerHTML =
-    escapeHTML(typingCurrent.h) +
-    `<span style="font-family:'Be Vietnam Pro',sans-serif;font-size:1rem;color:var(--accent);margin-left:10px;font-weight:500;vertical-align:middle">${escapeHTML(typingCurrent.p)}</span>`;
   document.getElementById("typing-feedback").textContent =
     "Đáp án: " + typingCurrent.h + " (" + typingCurrent.p + ") — " + typingCurrent.v;
 }
@@ -951,7 +943,7 @@ function toggleQuizPinyin(){
   quizPinyinVisible = !quizPinyinVisible;
   const el = document.getElementById("q-pinyin");
   const btn = document.getElementById("q-pinyin-toggle");
-  if(el) el.style.visibility = quizPinyinVisible ? "" : "hidden";
+  if(el) el.classList.toggle("quiz-pinyin-hidden", !quizPinyinVisible);
   if(btn) btn.innerHTML = (quizPinyinVisible ? "🔤 Ẩn Pinyin" : "🔤 Hiện Pinyin") + " <kbd>P</kbd>";
 }
 
