@@ -46100,6 +46100,558 @@
       "h": "作业时间表",
       "p": "zuòyè shíjiān biǎo",
       "v": "Bảng thời gian thao tác"
+    },
+    {
+      "h": "网测",
+      "p": "wǎngcè",
+      "v": "Kiểm tra mạng",
+      "hv": "võng trắc"
+    },
+    {
+      "h": "制程参数表",
+      "p": "zhìchéng cānshù biǎo",
+      "v": "Bảng thông số công đoạn",
+      "hv": "chế trình tham số biểu"
+    },
+    {
+      "h": "锡膏印刷机",
+      "p": "xīgāo yìnshuā jī",
+      "v": "Máy in kem hàn",
+      "hv": "tích cao ấn xoát cơ"
+    },
+    {
+      "h": "Hotbar焊接机",
+      "p": "Hotbar hànjiē jī",
+      "v": "Máy hàn Hotbar",
+      "hv": ""
+    },
+    {
+      "h": "热风枪",
+      "p": "rèfēngqiāng",
+      "v": "Súng khò nhiệt",
+      "hv": "nhiệt phong thương"
+    },
+    {
+      "h": "热缩套管",
+      "p": "rèsuō tàoguǎn",
+      "v": "Ống co nhiệt",
+      "hv": "nhiệt súc sáo quản"
+    },
+    {
+      "h": "环切位置",
+      "p": "huánqiē wèizhi",
+      "v": "Vị trí cắt vòng",
+      "hv": "hoàn thiết vị trí"
+    },
+    {
+      "h": "环切外径",
+      "p": "huánqiē wàijìng",
+      "v": "Đường kính ngoài tại vị trí cắt vòng",
+      "hv": "hoàn thiết ngoại kính"
+    },
+    {
+      "h": "停留时间",
+      "p": "tíngliú shíjiān",
+      "v": "Thời gian lưu",
+      "hv": "đình lưu thời gian"
+    },
+    {
+      "h": "V刀位置",
+      "p": "V dāo wèizhi",
+      "v": "Vị trí dao chữ V",
+      "hv": ""
+    },
+    {
+      "h": "V刀外径",
+      "p": "V dāo wàijìng",
+      "v": "Đường kính ngoài tại vị trí dao chữ V",
+      "hv": ""
+    },
+    {
+      "h": "拉出长度",
+      "p": "lāchū chángdù",
+      "v": "Chiều dài kéo ra",
+      "hv": "lạp xuất trường độ"
+    },
+    {
+      "h": "拉皮顺序",
+      "p": "lā pí shùnxù",
+      "v": "Thứ tự tuốt vỏ dây",
+      "hv": "lạp bì thuận tự"
+    },
+    {
+      "h": "余料切除",
+      "p": "yúliào qiēchú",
+      "v": "Cắt bỏ vật liệu thừa",
+      "hv": "dư liệu thiết trừ"
+    },
+    {
+      "h": "浸锡次数",
+      "p": "jìnxī cìshù",
+      "v": "Số lần nhúng thiếc",
+      "hv": "tẩm tích thứ số"
+    },
+    {
+      "h": "沾助焊剂次数",
+      "p": "zhān zhùhànjì cìshù",
+      "v": "Số lần nhúng chất trợ hàn (Flux)",
+      "hv": "triêm trợ hàn tễ thứ số"
+    },
+    {
+      "h": "首次浸锡速度",
+      "p": "shǒucì jìnxī sùdù",
+      "v": "Tốc độ nhúng thiếc lần đầu",
+      "hv": "thủ thứ tẩm tích tốc độ"
+    },
+    {
+      "h": "首次浸锡回退速度",
+      "p": "shǒucì jìnxī huítuì sùdù",
+      "v": "Tốc độ rút lùi sau lần nhúng thiếc đầu tiên",
+      "hv": "thủ thứ tẩm tích hồi thối tốc độ"
+    },
+    {
+      "h": "首次浸锡时长",
+      "p": "shǒucì jìnxī shícháng",
+      "v": "Thời gian nhúng thiếc lần đầu",
+      "hv": "thủ thứ tẩm tích thời trường"
+    },
+    {
+      "h": "浸锡后刮锡",
+      "p": "jìnxī hòu guāxī",
+      "v": "Gạt thiếc sau khi nhúng thiếc",
+      "hv": "tẩm tích hậu quát tích"
+    },
+    {
+      "h": "电测模块",
+      "p": "diàncè mókuài",
+      "v": "Mô-đun kiểm tra điện",
+      "hv": "điện trắc mô khối"
+    },
+    {
+      "h": "连续NG报警次数",
+      "p": "liánxù NG bàojǐng cìshù",
+      "v": "Số lần NG liên tiếp để kích hoạt cảnh báo",
+      "hv": "liên tục báo cảnh thứ số"
+    },
+    {
+      "h": "锡炉温度",
+      "p": "xīlú wēndù",
+      "v": "Nhiệt độ lò thiếc",
+      "hv": "tích lô ôn độ"
+    },
+    {
+      "h": "助焊剂烘干温度",
+      "p": "zhùhànjì hōnggān wēndù",
+      "v": "Nhiệt độ sấy khô chất trợ hàn",
+      "hv": "trợ hàn tễ phanh can ôn độ"
+    },
+    {
+      "h": "沾助焊剂位",
+      "p": "zhān zhùhànjì wèi",
+      "v": "Vị trí nhúng chất trợ hàn",
+      "hv": "triêm trợ hàn tễ vị"
+    },
+    {
+      "h": "沾锡位",
+      "p": "zhān xī wèi",
+      "v": "Vị trí nhúng thiếc",
+      "hv": "triêm tích vị"
+    },
+    {
+      "h": "测试模式设定",
+      "p": "cèshì móshì shèdìng",
+      "v": "Cài đặt chế độ kiểm tra",
+      "hv": "trắc thí mô thức thiết định"
+    },
+    {
+      "h": "短断路设定",
+      "p": "duǎn duànlù shèdìng",
+      "v": "Cài đặt kiểm tra ngắn mạch và hở mạch",
+      "hv": "đoản đoạn lộ thiết định"
+    },
+    {
+      "h": "导通电阻设定",
+      "p": "dǎotōng diànzǔ shèdìng",
+      "v": "Cài đặt điện trở thông mạch",
+      "hv": "đạo thông điện trở thiết định"
+    },
+    {
+      "h": "被动元件设定",
+      "p": "bèidòng yuánjiàn shèdìng",
+      "v": "Cài đặt linh kiện thụ động",
+      "hv": "bị động nguyên kiện thiết định"
+    },
+    {
+      "h": "高压条件设定",
+      "p": "gāoyā tiáojiàn shèdìng",
+      "v": "Cài đặt điều kiện điện áp cao",
+      "hv": "cao áp điều kiện thiết định"
+    },
+    {
+      "h": "测试项目设定",
+      "p": "cèshì xiàngmù shèdìng",
+      "v": "Cài đặt hạng mục kiểm tra",
+      "hv": "trắc thí hạng mục thiết định"
+    },
+    {
+      "h": "速度比例",
+      "p": "sùdù bǐlì",
+      "v": "Tỷ lệ tốc độ",
+      "hv": "tốc độ tỉ lệ"
+    },
+    {
+      "h": "环切速度",
+      "p": "huánqiē sùdù",
+      "v": "Tốc độ cắt vòng",
+      "hv": "hoàn thiết tốc độ"
+    },
+    {
+      "h": "送线速度",
+      "p": "sòngxiàn sùdù",
+      "v": "Tốc độ cấp dây",
+      "hv": "tống tuyến tốc độ"
+    },
+    {
+      "h": "夹线速度",
+      "p": "jiāxiàn sùdù",
+      "v": "Tốc độ kẹp dây",
+      "hv": "giáp tuyến tốc độ"
+    },
+    {
+      "h": "甩线速度",
+      "p": "shuǎixiàn sùdù",
+      "v": "Tốc độ văng dây",
+      "hv": "suất tuyến tốc độ"
+    },
+    {
+      "h": "排线速度",
+      "p": "páixiàn sùdù",
+      "v": "Tốc độ xếp dây",
+      "hv": "bài tuyến tốc độ"
+    },
+    {
+      "h": "左送线压力",
+      "p": "zuǒ sòngxiàn yālì",
+      "v": "Áp suất cấp dây bên trái",
+      "hv": "tả tống tuyến áp lực"
+    },
+    {
+      "h": "左剥线压力",
+      "p": "zuǒ bōxiàn yālì",
+      "v": "Áp suất tuốt dây bên trái",
+      "hv": "tả bác tuyến áp lực"
+    },
+    {
+      "h": "环刀待机高度",
+      "p": "huándāo dàijī gāodù",
+      "v": "Chiều cao chờ của dao cắt vòng",
+      "hv": "hoàn đao đãi cơ cao độ"
+    },
+    {
+      "h": "左压轮压线距离",
+      "p": "zuǒ yālún yāxiàn jùlí",
+      "v": "Khoảng cách ép dây của bánh lăn ép bên trái",
+      "hv": "tả áp luân áp tuyến cự ly"
+    },
+    {
+      "h": "拉皮速度",
+      "p": "lā pí sùdù",
+      "v": "Tốc độ tuốt vỏ dây",
+      "hv": "lạp bì tốc độ"
+    },
+    {
+      "h": "连续",
+      "p": "liánxù",
+      "v": "Liên tiếp",
+      "hv": "liên tục"
+    },
+    {
+      "h": "告警",
+      "p": "gàojǐng",
+      "v": "Cảnh báo",
+      "hv": "cáo cảnh"
+    },
+    {
+      "h": "电测",
+      "p": "diàncè",
+      "v": "Kiểm tra điện",
+      "hv": "điện trắc"
+    },
+    {
+      "h": "断路",
+      "p": "duànlù",
+      "v": "Hở mạch",
+      "hv": "đoạn lộ"
+    },
+    {
+      "h": "导通",
+      "p": "dǎotōng",
+      "v": "Thông mạch",
+      "hv": "đạo thông"
+    },
+    {
+      "h": "电阻",
+      "p": "diànzǔ",
+      "v": "Điện trở",
+      "hv": "điện trở"
+    },
+    {
+      "h": "被动元件",
+      "p": "bèidòng yuánjiàn",
+      "v": "Linh kiện thụ động",
+      "hv": "bị động nguyên kiện"
+    },
+    {
+      "h": "高压",
+      "p": "gāoyā",
+      "v": "Điện áp cao",
+      "hv": "cao áp"
+    },
+    {
+      "h": "测试项目",
+      "p": "cèshì xiàngmù",
+      "v": "Hạng mục kiểm tra",
+      "hv": "trắc thí hạng mục"
+    },
+    {
+      "h": "印刷",
+      "p": "yìnshuā",
+      "v": "In",
+      "hv": "ấn xoát"
+    },
+    {
+      "h": "热缩",
+      "p": "rèsuō",
+      "v": "Co nhiệt",
+      "hv": "nhiệt súc"
+    },
+    {
+      "h": "助焊剂",
+      "p": "zhùhànjì",
+      "v": "Chất trợ hàn (Flux)",
+      "hv": "trợ hàn tễ"
+    },
+    {
+      "h": "浸锡",
+      "p": "jìnxī",
+      "v": "Nhúng thiếc",
+      "hv": "tẩm tích"
+    },
+    {
+      "h": "刮锡",
+      "p": "guāxī",
+      "v": "Gạt thiếc",
+      "hv": "quát tích"
+    },
+    {
+      "h": "环切",
+      "p": "huánqiē",
+      "v": "Cắt vòng",
+      "hv": "hoàn thiết"
+    },
+    {
+      "h": "外径",
+      "p": "wàijìng",
+      "v": "Đường kính ngoài",
+      "hv": "ngoại kính"
+    },
+    {
+      "h": "停留",
+      "p": "tíngliú",
+      "v": "Lưu lại / dừng",
+      "hv": "đình lưu"
+    },
+    {
+      "h": "拉皮",
+      "p": "lā pí",
+      "v": "Tuốt vỏ dây",
+      "hv": "lạp bì"
+    },
+    {
+      "h": "送线",
+      "p": "sòngxiàn",
+      "v": "Cấp dây",
+      "hv": "tống tuyến"
+    },
+    {
+      "h": "夹线",
+      "p": "jiāxiàn",
+      "v": "Kẹp dây",
+      "hv": "giáp tuyến"
+    },
+    {
+      "h": "排线",
+      "p": "páixiàn",
+      "v": "Xếp dây",
+      "hv": "bài tuyến"
+    },
+    {
+      "h": "压轮",
+      "p": "yālún",
+      "v": "Bánh lăn ép",
+      "hv": "áp luân"
+    },
+    {
+      "h": "压力",
+      "p": "yālì",
+      "v": "Áp suất",
+      "hv": "áp lực"
+    },
+    {
+      "h": "待机高度",
+      "p": "dàijī gāodù",
+      "v": "Chiều cao chờ",
+      "hv": "đãi cơ cao độ"
+    },
+    {
+      "h": "烘干",
+      "p": "hōnggān",
+      "v": "Sấy khô",
+      "hv": "phanh can"
+    },
+    {
+      "h": "打印标签",
+      "p": "dǎyìn biāoqiān",
+      "v": "In tem nhãn",
+      "hv": "đả ấn tiêu thiêm"
+    },
+    {
+      "h": "防重码系统",
+      "p": "fáng chóngmǎ xìtǒng",
+      "v": "Hệ thống chống trùng mã",
+      "hv": "phòng trọng mã hệ thống"
+    },
+    {
+      "h": "项目保存",
+      "p": "xiàngmù bǎocún",
+      "v": "Lưu dự án",
+      "hv": "hạng mục bảo tồn"
+    },
+    {
+      "h": "调模板",
+      "p": "tiáo móbǎn",
+      "v": "Điều chỉnh mẫu / template",
+      "hv": "điều mô bản"
+    },
+    {
+      "h": "外发印刷",
+      "p": "wàifā yìnshuā",
+      "v": "In gia công bên ngoài",
+      "hv": "ngoại phát ấn xoát"
+    },
+    {
+      "h": "透明胶带",
+      "p": "tòumíng jiāodài",
+      "v": "Băng keo trong",
+      "hv": "thấu minh giao đái"
+    },
+    {
+      "h": "印刷膜厚",
+      "p": "yìnshuā móhòu",
+      "v": "Độ dày màng in",
+      "hv": "ấn xoát mô hậu"
+    },
+    {
+      "h": "端子保护套",
+      "p": "duānzǐ bǎohù tào",
+      "v": "Ống bảo vệ đầu cốt",
+      "hv": "đoan tử bảo hộ sáo"
+    },
+    {
+      "h": "成本增加",
+      "p": "chéngběn zēngjiā",
+      "v": "Chi phí tăng",
+      "hv": "thành bản tăng gia"
+    },
+    {
+      "h": "用户",
+      "p": "yònghù",
+      "v": "Người dùng",
+      "hv": "dụng hộ"
+    },
+    {
+      "h": "登录",
+      "p": "dēnglù",
+      "v": "Đăng nhập",
+      "hv": "đăng lục"
+    },
+    {
+      "h": "项目管理",
+      "p": "xiàngmù guǎnlǐ",
+      "v": "Quản lý dự án",
+      "hv": "hạng mục quản lý"
+    },
+    {
+      "h": "新增项目",
+      "p": "xīnzēng xiàngmù",
+      "v": "Thêm dự án mới",
+      "hv": "tân tăng hạng mục"
+    },
+    {
+      "h": "置为当前",
+      "p": "zhì wéi dāngqián",
+      "v": "Đặt làm hiện tại",
+      "hv": "trí vi đương tiền"
+    },
+    {
+      "h": "图像采集助手",
+      "p": "túxiàng cǎijí zhùshǒu",
+      "v": "Trợ lý thu thập hình ảnh",
+      "hv": "đồ tượng thái tập trợ thủ"
+    },
+    {
+      "h": "高级参数",
+      "p": "gāojí cānshù",
+      "v": "Thông số nâng cao",
+      "hv": "cao cấp tham số"
+    },
+    {
+      "h": "特征坐标切割",
+      "p": "tèzhēng zuòbiāo qiēgē",
+      "v": "Cắt theo tọa độ đặc trưng",
+      "hv": "đặc trưng tọa tiêu thiết cát"
+    },
+    {
+      "h": "剪切区域",
+      "p": "jiǎnqiē qūyù",
+      "v": "Khu vực cắt ảnh",
+      "hv": "tiễn thiết khu vực"
+    },
+    {
+      "h": "搜索区域",
+      "p": "sōusuǒ qūyù",
+      "v": "Khu vực tìm kiếm",
+      "hv": "sưu sách khu vực"
+    },
+    {
+      "h": "设为模板",
+      "p": "shè wéi móbǎn",
+      "v": "Đặt làm mẫu",
+      "hv": "thiết vi mô bản"
+    },
+    {
+      "h": "模板图像",
+      "p": "móbǎn túxiàng",
+      "v": "Hình ảnh mẫu",
+      "hv": "mô bản đồ tượng"
+    },
+    {
+      "h": "负责",
+      "p": "fùzé",
+      "v": "Phụ trách",
+      "hv": "phụ trách"
+    },
+    {
+      "h": "职场霸凌",
+      "p": "zhíchǎng bàlíng",
+      "v": "Bắt nạt nơi công sở",
+      "hv": "chức trường bá lăng"
+    },
+    {
+      "h": "申诉信",
+      "p": "shēnsù xìn",
+      "v": "Thư khiếu nại",
+      "hv": "thân tố tín"
     }
   ]
 }
