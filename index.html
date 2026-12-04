@@ -281,6 +281,38 @@ body.locked .login{display:grid}
 body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
 @keyframes loginIn{from{opacity:0;transform:translateY(24px) scale(.96);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
 @media(max-width:600px){.login-card{padding:28px 20px 22px}}
+
+/* ── HỌC THEO CỤM ── */
+.cl-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.cl-bar select,.cl-bar input{padding:11px 14px;border-radius:14px;border:1px solid var(--line);background:var(--glass2);color:var(--ink);font:500 .86rem "Be Vietnam Pro",sans-serif;outline:none;min-width:0}
+.cl-bar input{flex:1 1 220px}
+.cl-bar select:focus,.cl-bar input:focus{border-color:var(--primary)}
+.cl-msg{min-height:18px;font-size:.84rem;color:var(--bad);margin-bottom:8px}
+.cl-chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.cl-chip{position:relative;display:flex;flex-direction:column;align-items:center;gap:1px;min-width:80px;padding:9px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--glass);color:var(--ink);cursor:pointer;font-family:"Be Vietnam Pro",sans-serif;transition:all .2s}
+.cl-chip:hover{border-color:var(--primary);transform:translateY(-2px)}
+.cl-chip .cl-ch-h{font:700 1.2rem "Noto Serif SC",serif;line-height:1.2}
+.cl-chip .example-pin{margin:0;font-size:.68rem}
+.cl-chip .cl-ch-t{font-size:.64rem;font-weight:600;color:var(--soft)}
+.cl-chip.on{border-color:var(--primary);box-shadow:0 0 0 3px var(--spot)}
+.cl-chip.seen::after{content:"✓";position:absolute;top:3px;right:7px;font-size:.62rem;font-weight:700;color:var(--ok)}
+.cl-chip.cl-r-ant .cl-ch-t{color:var(--bad)}.cl-chip.cl-r-syn .cl-ch-t{color:var(--ok)}.cl-chip.cl-r-tp .cl-ch-t{color:var(--primary)}.cl-chip.cl-r-ch .cl-ch-t{color:var(--accent)}
+.cl-meaning{font-size:1.4rem;font-weight:600;margin:2px 0 6px}
+.cl-rel{display:inline-block;margin:4px 0 8px;padding:5px 14px;border-radius:999px;font-size:.8rem;font-weight:600}
+.cl-rel.cl-r-seed,.cl-rel.cl-r-tp{background:rgba(37,99,235,.12);color:var(--primary)}
+.cl-rel.cl-r-ant{background:var(--badbg);color:var(--bad)}
+.cl-rel.cl-r-syn{background:var(--okbg);color:var(--ok)}
+.cl-rel.cl-r-ch{background:rgba(8,145,178,.13);color:var(--accent)}
+.cl-ex{max-width:520px;margin:14px auto 0}
+.cl-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px;align-items:center}
+.cl-actions .mini{margin-top:0}
+.cl-test-h{font-size:.8rem;color:var(--soft);margin-bottom:8px}
+.cl-empty{color:var(--soft);padding:30px 0}
+.cl-miss{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0 4px}
+.cl-score{font-size:1.1rem;margin:4px 0 8px}
+.cl-lv{display:inline-block;padding:2px 12px;border-radius:999px;color:#fff;font-size:.7rem;font-weight:600;margin-bottom:10px}
+.cl-bar select{max-width:100%}.cl-bar #cl-topic{max-width:230px}.cl-bar input{flex:1 1 160px}
+@media(max-width:860px){.shell,.shell[data-page=home]{grid-template-columns:minmax(0,1fr)}.shell>nav,.main,.nav-links{min-width:0}}
 </style>
 </head>
 <body class="locked">
@@ -310,6 +342,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <button onclick="show('vocab')" id="btn-vocab"><span class="ni">📚</span><span class="nl">Từ vựng</span></button>
     <button onclick="show('quiz')" id="btn-quiz"><span class="ni">🧠</span><span class="nl">Quiz</span></button>
     <button onclick="show('typing')" id="btn-typing"><span class="ni">✍️</span><span class="nl">Luyện gõ</span></button>
+    <button onclick="show('cluster')" id="btn-cluster"><span class="ni">🧩</span><span class="nl">Theo cụm</span></button>
     <button onclick="show('review')" id="btn-review"><span class="ni">🔁</span><span class="nl">Ôn tập</span><span class="badge" id="due-badge"></span></button>
   </div>
   <div class="nav-foot">
@@ -397,7 +430,8 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
   </div>
   <div class="info-grid">
     <div class="info-card" role="button" tabindex="0" data-home-action="typing"><div class="ic">✍️</div><strong>Luyện gõ chữ Hán</strong><span>Nhìn nghĩa tiếng Việt, gõ chữ Hán và tự động chuyển từ</span></div>
-    <div class="info-card" role="button" tabindex="0" data-home-action="search"><div class="ic">🔍</div><strong>Tìm kiếm</strong><span>Tìm theo chữ Hán hoặc nghĩa</span></div>
+    <div class="info-card" role="button" tabindex="0" data-home-action="cluster"><div class="ic">🧩</div><strong>Học theo cụm</strong><span>Học một từ cùng các từ trái nghĩa, đồng nghĩa, cùng chủ đề</span></div>
+      <div class="info-card" role="button" tabindex="0" data-home-action="search"><div class="ic">🔍</div><strong>Tìm kiếm</strong><span>Tìm theo chữ Hán hoặc nghĩa</span></div>
     <div class="info-card" role="button" tabindex="0" data-home-action="flashcard"><div class="ic">🃏</div><strong>Thẻ lật</strong><span>Nhấn để xem nghĩa</span></div>
     <div class="info-card" role="button" tabindex="0" data-home-action="quiz"><div class="ic">🧠</div><strong>Quiz thích ứng</strong><span>Lọc theo cấp độ</span></div>
     <div class="info-card" role="button" tabindex="0" data-home-action="review"><div class="ic">🔁</div><strong>Ôn tập thông minh</strong><span>Từ hay quên được nhắc lại đúng lúc</span></div>
@@ -533,6 +567,27 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     </div>
     <div class="typing-note">Mẹo: Bật bộ gõ tiếng Trung Pinyin để nhập chữ Hán. Phím tắt: <kbd>Ctrl + Enter</kbd> xem đáp án · <kbd>Ctrl + →</kbd> bỏ qua · <kbd>Ctrl + Shift + Backspace</kbd> luyện lại. Sau khi xem đáp án, nhấn <kbd>Enter</kbd> để sang từ tiếp theo.</div>
   </div>
+</div>
+
+<!-- HỌC THEO CỤM -->
+<div class="section" id="cluster">
+  <h1>Học Theo Cụm</h1>
+  <p class="sub">Học một từ rồi học luôn các từ liên quan: trái nghĩa, đồng nghĩa, cùng chủ đề. Học hết cụm thì làm kiểm tra nhanh; từ làm sai sẽ tự vào phần Ôn tập.</p>
+  <div class="cl-bar">
+    <select id="cl-level" aria-label="Chọn cấp độ" onchange="clFilterChanged()">
+      <option value="all">Tất cả cấp độ</option><option value="hsk1">HSK 1</option><option value="hsk2">HSK 2</option>
+      <option value="hsk3">HSK 3</option><option value="hsk4">HSK 4</option><option value="hsk5">HSK 5</option><option value="hsk6">HSK 6</option><option value="xuong">Công xưởng</option>
+    </select>
+    <select id="cl-topic" aria-label="Chọn chủ đề" onchange="clRandom()"><option value="all">Tất cả chủ đề</option></select>
+    <input id="cl-seed" type="text" lang="zh" autocomplete="off" spellcheck="false" placeholder="Hoặc nhập từ bắt đầu: 大 / lớn / dà" aria-label="Nhập từ để bắt đầu cụm">
+    <button class="btn btn-outline" onclick="clSearchSeed()">Bắt đầu</button>
+    <button class="btn" onclick="clRandom()">🎲 Cụm ngẫu nhiên <kbd>N</kbd></button>
+  </div>
+  <div class="cl-msg" id="cl-msg" role="alert"></div>
+  <div class="stats" id="cl-stats"></div>
+  <div class="cl-chips" id="cl-chips"></div>
+  <div class="quiz-box" id="cl-box"><div class="cl-empty">Đang tải từ vựng...</div></div>
+  <div class="typing-note" style="text-align:center">Phím tắt: <kbd>←</kbd> <kbd>→</kbd> chuyển từ · <kbd>1</kbd>–<kbd>4</kbd> chọn đáp án khi kiểm tra · <kbd>Enter</kbd> câu tiếp · <kbd>N</kbd> cụm ngẫu nhiên khác</div>
 </div>
 
 </main>
@@ -1164,7 +1219,7 @@ document.addEventListener("pointermove",e=>{
 },{passive:true});
 
 // ── DASHBOARD: THỐNG KÊ, BIỂU ĐỒ, LỊCH, HỒ SƠ ──
-const PAGE_TITLES={home:"Trang chủ",vocab:"Từ vựng HSK",quiz:"Luyện tập Quiz",typing:"Luyện gõ chữ Hán",review:"Ôn tập thông minh"};
+const PAGE_TITLES={home:"Trang chủ",vocab:"Từ vựng HSK",quiz:"Luyện tập Quiz",typing:"Luyện gõ chữ Hán",cluster:"Học theo cụm",review:"Ôn tập thông minh"};
 let HIST_KEY="hsk-history-v1"; let hist={}; try{ hist=JSON.parse(localStorage.getItem(HIST_KEY)||"{}"); }catch(e){}
 function dkey(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 function dayVal(d,i){ return i===0?goalCount():(hist[dkey(d)]||0); }
@@ -1340,6 +1395,219 @@ async function initAuth(){
 }
 initAuth();
 
+// ── HỌC THEO CỤM ──
+const CL_LABEL={seed:"Trung tâm",ant:"Trái nghĩa",syn:"Đồng nghĩa",tp:"Cùng chủ đề",ch:"Cùng chữ"};
+let cl={seed:null,items:[],i:0,phase:"idle",seen:new Set(),t:null}, clByH=null, clFiltersReady=false;
+const clUsed=new Set();
+function clWordByH(h){
+  if(!clByH){ clByH=new Map(); allWords.forEach(w=>{ if(!clByH.has(w.h)) clByH.set(w.h,w); }); }
+  return clByH.get(h);
+}
+// Dựng cụm: từ gốc + tối đa 5 từ liên quan (trái nghĩa → đồng nghĩa → cùng chủ đề → cùng chữ Hán nếu còn thiếu).
+function clBuild(seed){
+  const items=[{w:seed,rel:"seed",why:""}], used=new Set([seed.h]);
+  const add=(w,rel,why)=>{ if(!w||used.has(w.h)) return; used.add(w.h); items.push({w,rel,why}); };
+  (seed.ant||[]).forEach(h=>add(clWordByH(h),"ant",h));
+  (seed.syn||[]).forEach(h=>add(clWordByH(h),"syn",h));
+  if(seed.tp){
+    const lv=document.getElementById("cl-level").value;
+    let pool=allWords.filter(w=>w.tp===seed.tp&&!used.has(w.h)&&(lv==="all"||w.lvl===lv));
+    if(pool.length<3) pool=allWords.filter(w=>w.tp===seed.tp&&!used.has(w.h));
+    pool=shuffle(pool).sort((a,b)=>(b.lvl===seed.lvl)-(a.lvl===seed.lvl));
+    for(const w of pool){ if(items.length>=6) break; add(w,"tp",seed.tp); }
+  }
+  if(items.length<4){
+    const chars=[...seed.h];
+    for(const w of shuffle(allWords.filter(w=>!used.has(w.h)&&chars.some(c=>w.h.includes(c))))){
+      if(items.length>=4) break; add(w,"ch",chars.find(c=>w.h.includes(c)));
+    }
+  }
+  return items;
+}
+function clRelText(it){
+  const s=cl.seed.h;
+  if(it.rel==="seed") return "Từ trung tâm"+(it.w.tp?" · Chủ đề: "+escapeHTML(it.w.tp):"");
+  if(it.rel==="ant") return "↔ Trái nghĩa / đối ứng với "+escapeHTML(s);
+  if(it.rel==="syn") return "≈ Đồng / gần nghĩa với "+escapeHTML(s);
+  if(it.rel==="tp") return "# Cùng chủ đề: "+escapeHTML(it.why);
+  return "字 Cùng chữ "+escapeHTML(it.why)+" với "+escapeHTML(s);
+}
+function clMsg(t){ const m=document.getElementById("cl-msg"); if(m) m.textContent=t||""; }
+function clFilterOptions(){
+  const lv=document.getElementById("cl-level").value, sel=document.getElementById("cl-topic"), old=sel.value, cnt={};
+  allWords.forEach(w=>{ if(w.tp&&(lv==="all"||w.lvl===lv)) cnt[w.tp]=(cnt[w.tp]||0)+1; });
+  sel.innerHTML='<option value="all">Tất cả chủ đề</option>'+Object.keys(cnt).sort((a,b)=>a.localeCompare(b,"vi")).map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)} (${cnt[t]})</option>`).join("");
+  sel.value=cnt[old]?old:"all";
+}
+function clFilterChanged(){ clFilterOptions(); clRandom(); }
+function clCandidates(){
+  const lv=document.getElementById("cl-level").value, tp=document.getElementById("cl-topic").value;
+  const size={}; allWords.forEach(w=>{ if(w.tp) size[w.tp]=(size[w.tp]||0)+1; });
+  return allWords.filter(w=>(lv==="all"||w.lvl===lv)&&(tp==="all"||w.tp===tp)&&(w.ant||w.syn||(w.tp&&size[w.tp]>=4)));
+}
+function clRandom(){
+  if(!allWords.length) return;
+  clMsg("");
+  let pool=clCandidates();
+  if(!pool.length){ clMsg("Chưa có dữ liệu liên quan cho bộ lọc này (cần file hsk-relations.json cùng thư mục với index.html)."); return; }
+  let fresh=pool.filter(w=>!clUsed.has(w.h));
+  if(!fresh.length){ pool.forEach(w=>clUsed.delete(w.h)); fresh=pool; }
+  clStart(fresh[Math.floor(Math.random()*fresh.length)]);
+}
+function clSearchSeed(){
+  const raw=document.getElementById("cl-seed").value.trim();
+  if(!raw) return clRandom();
+  const q=raw.toLowerCase(), qp=q.replace(/\s+/g,"");
+  const w=allWords.find(x=>x.h===raw)||allWords.find(x=>x.h.includes(raw))||allWords.find(x=>x.v.toLowerCase()===q)
+    ||allWords.find(x=>x.p.toLowerCase().replace(/\s+/g,"")===qp)||allWords.find(x=>x.v.toLowerCase().includes(q));
+  if(!w){ clMsg("Không tìm thấy từ \""+raw+"\"."); return; }
+  clMsg(""); clStart(w);
+}
+function clStart(seed){
+  const items=clBuild(seed);
+  if(items.length<2){ clMsg("Từ "+seed.h+" chưa có từ liên quan. Hãy thử từ khác."); return; }
+  clUsed.add(seed.h);
+  // Bỏ focus khỏi thanh điều khiển để Enter/Space/phím mũi tên điều khiển việc học, không kích hoạt lại nút vừa bấm.
+  const fa=document.activeElement; if(fa&&fa.closest&&fa.closest(".cl-bar")) fa.blur();
+  cl={seed,items,i:0,phase:"learn",seen:new Set(),t:null};
+  clRender();
+}
+function clRender(){
+  const box=document.getElementById("cl-box"), chips=document.getElementById("cl-chips"), st=document.getElementById("cl-stats");
+  if(cl.phase==="idle"){ box.innerHTML='<div class="cl-empty">Nhấn “Cụm ngẫu nhiên” hoặc nhập một từ để bắt đầu.</div>'; chips.innerHTML=""; st.innerHTML=""; return; }
+  chips.innerHTML=cl.items.map((it,i)=>`<button class="cl-chip cl-r-${it.rel}${i===cl.i&&cl.phase==="learn"?" on":""}${cl.seen.has(i)?" seen":""}" onclick="clGo(${i})" aria-label="${escapeHTML(it.w.h+" "+it.w.v)}">
+    <span class="cl-ch-h">${escapeHTML(it.w.h)}</span><span class="example-pin">${escapeHTML(it.w.p)}</span><span class="cl-ch-t">${CL_LABEL[it.rel]}</span></button>`).join("");
+  st.innerHTML=`<div class="stat-chip">Cụm: <strong>${cl.items.length}</strong> từ</div><div class="stat-chip">Đã xem: <strong>${cl.seen.size}/${cl.items.length}</strong></div>`
+    +(cl.seed.tp?`<div class="stat-chip">Chủ đề: <strong>${escapeHTML(cl.seed.tp)}</strong></div>`:"");
+  if(cl.phase==="learn") clRenderLearn(); else if(cl.phase==="test") clRenderTest(); else clRenderDone();
+}
+function clGo(i){ cl.phase="learn"; cl.i=i; clRender(); }
+function clPrev(){ if(cl.i>0){ cl.i--; clRender(); } }
+function clNext(){
+  if(cl.i<cl.items.length-1){ cl.i++; clRender(); }
+  else clStartTest();
+}
+function clRenderLearn(){
+  const it=cl.items[cl.i], w=it.w, last=cl.i===cl.items.length-1; cl.seen.add(cl.i);
+  document.getElementById("cl-stats").children[1].innerHTML=`Đã xem: <strong>${cl.seen.size}/${cl.items.length}</strong>`;
+  const chipEl=document.getElementById("cl-chips").children[cl.i]; if(chipEl) chipEl.classList.add("seen");
+  document.getElementById("cl-box").innerHTML=`
+    <span class="lv lv-${w.lvl} cl-lv">${lvName(w.lvl)}</span>
+    <div class="quiz-hanzi">${escapeHTML(w.h)}</div>
+    <div class="quiz-pinyin">${escapeHTML(w.p)}</div>
+    <div class="cl-meaning">${escapeHTML(w.v)}</div>
+    <div class="cl-rel cl-r-${it.rel}">${clRelText(it)}</div>
+    ${(w.hv||w.ex||w.exv)?`<div class="extra-detail cl-ex">
+      ${w.hv?`<div class="hanviet">Hán Việt: ${escapeHTML(w.hv)}</div>`:""}
+      ${w.ex?`<div class="example-cn">${escapeHTML(w.ex)}</div>`:""}
+      ${w.exp?`<div class="example-pin">${escapeHTML(w.exp)}</div>`:""}
+      ${w.exv?`<div class="example-vn">${escapeHTML(w.exv)}</div>`:""}</div>`:""}
+    <div class="cl-actions">
+      <button class="btn btn-outline" onclick="clPrev()" ${cl.i===0?"disabled":""}>← Trước <kbd>←</kbd></button>
+      <button class="mini${srs[wk(w)]?" added":""}" id="cl-srs" onclick="clAddSrs()">${srs[wk(w)]?"✓ Đã trong ôn tập":"＋ Ôn tập"}</button>
+      ${it.rel!=="seed"?`<button class="mini" onclick="clRecenter(${cl.i})">🧩 Mở cụm quanh từ này</button>`:""}
+      <button class="btn" onclick="clNext()">${last?"Kiểm tra cụm ✓":"Tiếp →"} <kbd>→</kbd></button>
+    </div>`;
+}
+function clAddSrs(){
+  const w=cl.items[cl.i].w; srsAdd(w,false);
+  const b=document.getElementById("cl-srs"); if(b){ b.classList.add("added"); b.textContent="✓ Đã trong ôn tập"; }
+}
+function clRecenter(i){ clStart(cl.items[i].w); }
+
+// Kiểm tra nhanh: hỏi nghĩa từng từ trong cụm, đáp án gây nhiễu ưu tiên lấy từ chính cụm.
+function clStartTest(){
+  cl.phase="test"; cl.t={order:shuffle(cl.items.map((_,i)=>i)),n:0,score:0,answered:false,miss:[],cur:null};
+  clMakeQuestion(); clRender();
+}
+function clMakeQuestion(){
+  const t=cl.t, w=cl.items[t.order[t.n]].w, seenV=new Set([w.v]), opts=[];
+  const take=list=>{ for(const x of list){ if(opts.length>=3) break; if(!seenV.has(x.v)){ seenV.add(x.v); opts.push(x); } } };
+  take(shuffle(cl.items.map(x=>x.w).filter(x=>x.h!==w.h)));
+  if(opts.length<3) take(shuffle(allWords.filter(x=>x.lvl===w.lvl)));
+  if(opts.length<3) take(shuffle(allWords));
+  t.cur={w,opts:shuffle([w,...opts])}; t.answered=false;
+}
+function clRenderTest(){
+  const t=cl.t, c=t.cur, N=t.order.length;
+  document.getElementById("cl-box").innerHTML=`
+    <div class="cl-test-h">Kiểm tra cụm “${escapeHTML(cl.seed.h)}” · câu ${t.n+1}/${N}</div>
+    <div class="quiz-hanzi">${escapeHTML(c.w.h)}</div>
+    <div class="quiz-pinyin">${escapeHTML(c.w.p)}</div>
+    <div class="quiz-result" id="cl-res"></div>
+    <div class="quiz-choices" id="cl-choices">${c.opts.map((o,i)=>`<button class="choice-btn" data-k="${i+1}" onclick="clAnswer(${i})">${escapeHTML(o.v)}</button>`).join("")}</div>
+    <div class="cl-actions"><button class="btn" id="cl-tnext" style="display:none" onclick="clTestNext()">${t.n===N-1?"Xem kết quả":"Câu tiếp →"} <kbd>Enter</kbd></button></div>
+    <div class="cl-actions"><button class="mini" onclick="clGo(0)">← Về học lại cụm</button></div>`;
+}
+function clAnswer(i){
+  const t=cl.t; if(t.answered) return; t.answered=true; goalTick();
+  const c=t.cur, ok=c.opts[i].h===c.w.h, btns=document.getElementById("cl-choices").children, res=document.getElementById("cl-res");
+  if(ok){ t.score++; btns[i].classList.add("correct"); res.textContent="✅ Chính xác!"; res.style.color="var(--ok)"; }
+  else{
+    t.miss.push(c.w); srsAdd(c.w); btns[i].classList.add("wrong");
+    c.opts.forEach((o,j)=>{ if(o.h===c.w.h) btns[j].classList.add("correct"); });
+    res.textContent="❌ Sai — đáp án: "+c.w.v; res.style.color="var(--bad)";
+  }
+  document.getElementById("cl-tnext").style.display="inline-block";
+}
+function clTestNext(){
+  const t=cl.t; if(!t||!t.answered) return;
+  t.n++;
+  if(t.n>=t.order.length){ cl.phase="done"; } else clMakeQuestion();
+  clRender();
+}
+function clRenderDone(){
+  const t=cl.t, N=t.order.length, perfect=t.score===N;
+  document.getElementById("cl-box").innerHTML=`
+    <div class="emo-txt">${perfect?"🎉":"💪"}</div>
+    <h2>Hoàn thành cụm “${escapeHTML(cl.seed.h)}”</h2>
+    <div class="cl-score">Đúng <strong>${t.score}/${N}</strong></div>
+    ${t.miss.length?`<div class="sub" style="margin:8px 0 0">Từ cần chú ý (đã được thêm vào Ôn tập):</div>
+      <div class="cl-miss">${t.miss.map(w=>`<span class="cl-chip" style="cursor:default"><span class="cl-ch-h">${escapeHTML(w.h)}</span><span class="example-pin">${escapeHTML(w.p)}</span><span class="cl-ch-t">${escapeHTML(w.v)}</span></span>`).join("")}</div>`
+      :`<div class="sub" style="margin:8px 0 0">Bạn nhớ hết các từ trong cụm này.</div>`}
+    <div class="cl-actions">
+      <button class="btn btn-outline" onclick="clGo(0)">Học lại cụm này</button>
+      <button class="btn" onclick="clRandom()">🎲 Cụm tiếp theo <kbd>N</kbd></button>
+    </div>`;
+}
+function clOnShow(){
+  if(!allWords.length) return;
+  if(!clFiltersReady){ clFilterOptions(); clFiltersReady=true; }
+  if(cl.phase==="idle") clRandom(); else clRender();
+}
+document.getElementById("cl-seed").addEventListener("keydown",e=>{ if(e.key==="Enter"&&!e.isComposing){ e.preventDefault(); clSearchSeed(); } });
+document.addEventListener("keydown",e=>{
+  const sec=document.getElementById("cluster");
+  if(!sec||!sec.classList.contains("active")||e.isComposing||e.ctrlKey||e.metaKey||e.altKey) return;
+  const tag=e.target.tagName||"";
+  if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA") return;
+  const k=e.key, kl=k.toLowerCase();
+  if(cl.phase==="learn"){
+    if(k==="ArrowRight"||((k==="Enter"||k===" ")&&tag!=="BUTTON")){ e.preventDefault(); clNext(); }
+    else if(k==="ArrowLeft"){ e.preventDefault(); clPrev(); }
+    else if(kl==="n"){ e.preventDefault(); clRandom(); }
+  } else if(cl.phase==="test"){
+    const idx={"1":0,"2":1,"3":2,"4":3,a:0,b:1,c:2,d:3}[kl];
+    if(idx!==undefined){ e.preventDefault(); const b=document.getElementById("cl-choices").children[idx]; if(b) b.click(); }
+    else if(k==="ArrowRight"||((k==="Enter"||k===" ")&&tag!=="BUTTON")){ e.preventDefault(); if(cl.t.answered) clTestNext(); }
+  } else if(cl.phase==="done"||cl.phase==="idle"){
+    if(kl==="n"){ e.preventDefault(); clRandom(); }
+  }
+});
+
+// Nạp quan hệ từ vựng (chủ đề, trái nghĩa, đồng nghĩa) từ hsk-relations.json; thiếu file thì các tính năng khác vẫn chạy bình thường.
+async function loadRelations(levels){
+  try{
+    const r=await fetch("./hsk-relations.json",{cache:"no-cache"});
+    if(!r.ok) return;
+    const rel=(await r.json()).words||{}, done=new Set();
+    levels.forEach(l=>HSK[l].forEach(w=>{
+      const e=rel[w.h]; if(!e||done.has(w.h)) return; done.add(w.h);
+      if(e.tp) w.tp=e.tp; if(e.ant) w.ant=[...e.ant]; if(e.syn) w.syn=[...e.syn];
+    }));
+  }catch(err){ console.warn("Không nạp được hsk-relations.json:", err); }
+}
+
 // ── NAV ──
 function show(id){
   document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));
@@ -1358,6 +1626,7 @@ function show(id){
   else setTimeout(()=>{ quizSettingsUI(); document.getElementById("qs-start").focus(); },50);
   if(id==="review") renderReview();
   if(id==="home") renderGoal();
+  if(id==="cluster") clOnShow();
   if(id==="typing") setTimeout(()=>document.getElementById("typing-input").focus(), 50);
 }
 
@@ -1375,6 +1644,8 @@ async function loadVocabulary(){
     }
 
     HSK = data;
+    await loadRelations(levels);
+    clByH = null;
     allWords = [];
 
     // Nạp tường minh đủ 6 cấp độ để HSK5 và HSK6 luôn được đưa vào bộ thẻ lật.
@@ -1426,6 +1697,8 @@ function activateHomeCard(target){
   if(action === "typing"){
     show("typing");
     if(allWords.length && !typingCurrent) resetTyping();
+  } else if(action === "cluster"){
+    show("cluster");
   } else if(action === "search"){
     show("vocab");
     document.getElementById("search-input").focus();

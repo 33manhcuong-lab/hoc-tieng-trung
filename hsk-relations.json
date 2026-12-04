@@ -1,0 +1,2710 @@
+{
+ "_note": "Quan hệ từ vựng: tp=chủ đề, ant=trái nghĩa/đối ứng, syn=đồng/gần nghĩa. Khóa là chữ Hán.",
+ "words": {
+  "爱": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "恨"
+   ]
+  },
+  "八": {
+   "tp": "Số đếm & đo lường"
+  },
+  "爸爸": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "妈妈"
+   ]
+  },
+  "杯子": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "北京": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "菜": {
+   "tp": "Ăn uống"
+  },
+  "茶": {
+   "tp": "Đồ uống"
+  },
+  "吃": {
+   "tp": "Ăn uống"
+  },
+  "出租车": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "打电话": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "大": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "小"
+   ]
+  },
+  "电脑": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "电视": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "电影": {
+   "tp": "Giải trí & thể thao"
+  },
+  "东西": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "都": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "读": {
+   "tp": "Học tập"
+  },
+  "对不起": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "抱歉"
+   ]
+  },
+  "多少": {
+   "tp": "Từ để hỏi"
+  },
+  "儿子": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "女儿"
+   ]
+  },
+  "二": {
+   "tp": "Số đếm & đo lường"
+  },
+  "饭店": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "飞机": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "高兴": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "难过"
+   ],
+   "syn": [
+    "快乐",
+    "开心"
+   ]
+  },
+  "工作": {
+   "tp": "Công việc"
+  },
+  "狗": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "汉语": {
+   "tp": "Học tập"
+  },
+  "好": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "喝": {
+   "tp": "Đồ uống"
+  },
+  "和": {
+   "tp": "Liên từ & từ nối"
+  },
+  "很": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "非常"
+   ]
+  },
+  "后面": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "前面"
+   ]
+  },
+  "回": {
+   "tp": "Di chuyển"
+  },
+  "几": {
+   "tp": "Từ để hỏi"
+  },
+  "家": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "叫": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "今天": {
+   "tp": "Thời gian"
+  },
+  "九": {
+   "tp": "Số đếm & đo lường"
+  },
+  "开": {
+   "tp": "Hành động với đồ vật",
+   "ant": [
+    "关"
+   ]
+  },
+  "来": {
+   "tp": "Di chuyển",
+   "ant": [
+    "去"
+   ]
+  },
+  "老师": {
+   "tp": "Học tập",
+   "ant": [
+    "学生"
+   ]
+  },
+  "冷": {
+   "tp": "Thời tiết",
+   "ant": [
+    "热"
+   ]
+  },
+  "六": {
+   "tp": "Số đếm & đo lường"
+  },
+  "妈妈": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "爸爸"
+   ]
+  },
+  "买": {
+   "tp": "Mua bán & kinh tế",
+   "ant": [
+    "卖"
+   ],
+   "syn": [
+    "购物"
+   ]
+  },
+  "猫": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "米饭": {
+   "tp": "Ăn uống"
+  },
+  "明天": {
+   "tp": "Thời gian",
+   "ant": [
+    "昨天"
+   ]
+  },
+  "哪": {
+   "tp": "Từ để hỏi"
+  },
+  "哪儿": {
+   "tp": "Từ để hỏi"
+  },
+  "那": {
+   "tp": "Đại từ"
+  },
+  "能": {
+   "syn": [
+    "可以"
+   ]
+  },
+  "你": {
+   "tp": "Đại từ"
+  },
+  "你好": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "年": {
+   "tp": "Thời gian"
+  },
+  "女儿": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "儿子"
+   ]
+  },
+  "朋友": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "漂亮": {
+   "syn": [
+    "美丽"
+   ]
+  },
+  "苹果": {
+   "tp": "Ăn uống"
+  },
+  "七": {
+   "tp": "Số đếm & đo lường"
+  },
+  "钱": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "前面": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "后面"
+   ]
+  },
+  "请": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "去": {
+   "tp": "Di chuyển",
+   "ant": [
+    "来"
+   ]
+  },
+  "热": {
+   "tp": "Thời tiết",
+   "ant": [
+    "冷"
+   ]
+  },
+  "认识": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "三": {
+   "tp": "Số đếm & đo lường"
+  },
+  "商店": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "上": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "下"
+   ]
+  },
+  "上午": {
+   "tp": "Thời gian",
+   "ant": [
+    "下午"
+   ]
+  },
+  "谁": {
+   "tp": "Từ để hỏi"
+  },
+  "什么": {
+   "tp": "Từ để hỏi"
+  },
+  "十": {
+   "tp": "Số đếm & đo lường"
+  },
+  "时候": {
+   "tp": "Thời gian"
+  },
+  "书": {
+   "tp": "Học tập"
+  },
+  "水": {
+   "tp": "Đồ uống"
+  },
+  "水果": {
+   "tp": "Ăn uống"
+  },
+  "睡觉": {
+   "tp": "Sinh hoạt hằng ngày",
+   "ant": [
+    "起床"
+   ]
+  },
+  "说": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "四": {
+   "tp": "Số đếm & đo lường"
+  },
+  "他": {
+   "tp": "Đại từ",
+   "ant": [
+    "她"
+   ]
+  },
+  "她": {
+   "tp": "Đại từ",
+   "ant": [
+    "他"
+   ]
+  },
+  "太": {
+   "tp": "Phó từ mức độ"
+  },
+  "天气": {
+   "tp": "Thời tiết"
+  },
+  "听": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "同学": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "我": {
+   "tp": "Đại từ"
+  },
+  "我们": {
+   "tp": "Đại từ"
+  },
+  "五": {
+   "tp": "Số đếm & đo lường"
+  },
+  "喜欢": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "下": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "上"
+   ]
+  },
+  "下午": {
+   "tp": "Thời gian",
+   "ant": [
+    "上午"
+   ]
+  },
+  "下雨": {
+   "tp": "Thời tiết",
+   "ant": [
+    "晴"
+   ]
+  },
+  "先生": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "现在": {
+   "tp": "Thời gian"
+  },
+  "想": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "小": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "大"
+   ]
+  },
+  "写": {
+   "tp": "Học tập"
+  },
+  "谢谢": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "感激"
+   ]
+  },
+  "星期": {
+   "tp": "Thời gian"
+  },
+  "学生": {
+   "tp": "Học tập",
+   "ant": [
+    "老师"
+   ]
+  },
+  "学习": {
+   "tp": "Học tập"
+  },
+  "学校": {
+   "tp": "Học tập"
+  },
+  "一": {
+   "tp": "Số đếm & đo lường"
+  },
+  "医生": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "医院": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "月": {
+   "tp": "Thời gian"
+  },
+  "再见": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "怎么样": {
+   "tp": "Từ để hỏi"
+  },
+  "这": {
+   "tp": "Đại từ"
+  },
+  "中国": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "中午": {
+   "tp": "Thời gian"
+  },
+  "桌子": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "字": {
+   "tp": "Học tập"
+  },
+  "昨天": {
+   "tp": "Thời gian",
+   "ant": [
+    "明天"
+   ]
+  },
+  "坐": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "白": {
+   "tp": "Màu sắc",
+   "ant": [
+    "黑"
+   ]
+  },
+  "百": {
+   "tp": "Số đếm & đo lường"
+  },
+  "帮助": {
+   "syn": [
+    "帮"
+   ]
+  },
+  "报纸": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "宾馆": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "长": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "短"
+   ]
+  },
+  "唱歌": {
+   "tp": "Giải trí & thể thao"
+  },
+  "出": {
+   "tp": "Di chuyển",
+   "ant": [
+    "进"
+   ]
+  },
+  "穿": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "错": {
+   "ant": [
+    "对"
+   ]
+  },
+  "大家": {
+   "tp": "Đại từ"
+  },
+  "但是": {
+   "tp": "Liên từ & từ nối"
+  },
+  "到": {
+   "tp": "Di chuyển",
+   "ant": [
+    "离开"
+   ]
+  },
+  "地方": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "弟弟": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "哥哥"
+   ]
+  },
+  "懂": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "了解",
+    "明白"
+   ]
+  },
+  "对": {
+   "ant": [
+    "错"
+   ]
+  },
+  "房间": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "非常": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "很"
+   ]
+  },
+  "高": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "矮"
+   ]
+  },
+  "告诉": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "哥哥": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "弟弟"
+   ]
+  },
+  "公共汽车": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "公司": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "贵": {
+   "tp": "Mua bán & kinh tế",
+   "ant": [
+    "便宜"
+   ]
+  },
+  "过": {
+   "tp": "Di chuyển"
+  },
+  "还": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "孩子": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "好吃": {
+   "tp": "Ăn uống"
+  },
+  "黑": {
+   "tp": "Màu sắc",
+   "ant": [
+    "白"
+   ]
+  },
+  "红": {
+   "tp": "Màu sắc"
+  },
+  "欢迎": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "还是": {
+   "tp": "Liên từ & từ nối"
+  },
+  "回答": {
+   "tp": "Giao tiếp & lời nói",
+   "ant": [
+    "问"
+   ]
+  },
+  "火车站": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "机场": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "鸡蛋": {
+   "tp": "Ăn uống"
+  },
+  "教室": {
+   "tp": "Học tập"
+  },
+  "结婚": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "姐姐": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "妹妹"
+   ]
+  },
+  "介绍": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "进": {
+   "tp": "Di chuyển",
+   "ant": [
+    "出"
+   ]
+  },
+  "近": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "远"
+   ]
+  },
+  "觉得": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "认为"
+   ]
+  },
+  "开始": {
+   "ant": [
+    "结束"
+   ]
+  },
+  "考试": {
+   "tp": "Học tập"
+  },
+  "可能": {
+   "syn": [
+    "也许"
+   ]
+  },
+  "可以": {
+   "syn": [
+    "能"
+   ]
+  },
+  "快": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "慢"
+   ]
+  },
+  "快乐": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "难过"
+   ],
+   "syn": [
+    "高兴",
+    "开心"
+   ]
+  },
+  "两": {
+   "tp": "Số đếm & đo lường"
+  },
+  "路": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "旅游": {
+   "tp": "Giải trí & thể thao"
+  },
+  "卖": {
+   "tp": "Mua bán & kinh tế",
+   "ant": [
+    "买"
+   ]
+  },
+  "慢": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "快"
+   ]
+  },
+  "忙": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "妹妹": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "姐姐"
+   ]
+  },
+  "门": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "面条": {
+   "tp": "Ăn uống"
+  },
+  "男": {
+   "ant": [
+    "女"
+   ]
+  },
+  "牛奶": {
+   "tp": "Đồ uống"
+  },
+  "女": {
+   "ant": [
+    "男"
+   ]
+  },
+  "旁边": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "跑步": {
+   "tp": "Giải trí & thể thao"
+  },
+  "便宜": {
+   "tp": "Mua bán & kinh tế",
+   "ant": [
+    "贵"
+   ]
+  },
+  "票": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "妻子": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "丈夫"
+   ]
+  },
+  "骑": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "起床": {
+   "tp": "Sinh hoạt hằng ngày",
+   "ant": [
+    "睡觉"
+   ]
+  },
+  "千": {
+   "tp": "Số đếm & đo lường"
+  },
+  "晴": {
+   "tp": "Thời tiết",
+   "ant": [
+    "下雨"
+   ]
+  },
+  "如果": {
+   "tp": "Liên từ & từ nối"
+  },
+  "上班": {
+   "tp": "Công việc"
+  },
+  "身体": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "生病": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "生日": {
+   "tp": "Thời gian"
+  },
+  "时间": {
+   "tp": "Thời gian"
+  },
+  "手机": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "送": {
+   "tp": "Hành động với đồ vật"
+  },
+  "所以": {
+   "tp": "Liên từ & từ nối",
+   "syn": [
+    "因此"
+   ]
+  },
+  "踢足球": {
+   "tp": "Giải trí & thể thao"
+  },
+  "跳舞": {
+   "tp": "Giải trí & thể thao"
+  },
+  "外": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "玩": {
+   "tp": "Giải trí & thể thao"
+  },
+  "晚上": {
+   "tp": "Thời gian",
+   "ant": [
+    "早上"
+   ]
+  },
+  "为什么": {
+   "tp": "Từ để hỏi"
+  },
+  "问": {
+   "tp": "Giao tiếp & lời nói",
+   "ant": [
+    "回答"
+   ]
+  },
+  "西瓜": {
+   "tp": "Ăn uống"
+  },
+  "小时": {
+   "tp": "Thời gian"
+  },
+  "笑": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "新": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "老"
+   ]
+  },
+  "休息": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "雪": {
+   "tp": "Thời tiết"
+  },
+  "颜色": {
+   "tp": "Màu sắc"
+  },
+  "眼睛": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "药": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "也": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "已经": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "因为": {
+   "tp": "Liên từ & từ nối"
+  },
+  "游泳": {
+   "tp": "Giải trí & thể thao"
+  },
+  "鱼": {
+   "tp": "Ăn uống"
+  },
+  "远": {
+   "tp": "Phương hướng & vị trí",
+   "ant": [
+    "近"
+   ]
+  },
+  "运动": {
+   "tp": "Giải trí & thể thao"
+  },
+  "再": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "早上": {
+   "tp": "Thời gian",
+   "ant": [
+    "晚上"
+   ]
+  },
+  "丈夫": {
+   "tp": "Gia đình & quan hệ",
+   "ant": [
+    "妻子"
+   ]
+  },
+  "找": {
+   "tp": "Hành động với đồ vật"
+  },
+  "知道": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "自行车": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "走": {
+   "tp": "Di chuyển"
+  },
+  "矮": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "高"
+   ]
+  },
+  "爱好": {
+   "tp": "Giải trí & thể thao"
+  },
+  "安静": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "热闹"
+   ],
+   "syn": [
+    "平静",
+    "恬静"
+   ]
+  },
+  "班": {
+   "tp": "Học tập"
+  },
+  "搬": {
+   "tp": "Hành động với đồ vật"
+  },
+  "办法": {
+   "syn": [
+    "方法"
+   ]
+  },
+  "办公室": {
+   "tp": "Công việc"
+  },
+  "帮": {
+   "syn": [
+    "帮助"
+   ]
+  },
+  "饱": {
+   "tp": "Ăn uống",
+   "ant": [
+    "饿"
+   ]
+  },
+  "鼻子": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "必须": {
+   "syn": [
+    "务必"
+   ]
+  },
+  "变化": {
+   "tp": "Thay đổi & phát triển",
+   "syn": [
+    "改变"
+   ]
+  },
+  "别人": {
+   "tp": "Đại từ"
+  },
+  "冰箱": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "不但": {
+   "tp": "Liên từ & từ nối"
+  },
+  "超市": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "衬衫": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "成绩": {
+   "tp": "Học tập",
+   "syn": [
+    "成就"
+   ]
+  },
+  "城市": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "迟到": {
+   "ant": [
+    "早"
+   ]
+  },
+  "除了": {
+   "tp": "Liên từ & từ nối"
+  },
+  "船": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "词典": {
+   "tp": "Học tập"
+  },
+  "聪明": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "打扫": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "带": {
+   "tp": "Hành động với đồ vật"
+  },
+  "担心": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "害怕",
+    "着急"
+   ]
+  },
+  "蛋糕": {
+   "tp": "Ăn uống"
+  },
+  "灯": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "地图": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "地铁": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "电梯": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "动物": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "短": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "长"
+   ]
+  },
+  "锻炼": {
+   "tp": "Giải trí & thể thao"
+  },
+  "饿": {
+   "tp": "Ăn uống",
+   "ant": [
+    "饱"
+   ]
+  },
+  "耳朵": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "发现": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "方便": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "放": {
+   "tp": "Hành động với đồ vật",
+   "ant": [
+    "拿"
+   ]
+  },
+  "放假": {
+   "tp": "Công việc"
+  },
+  "附近": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "复习": {
+   "tp": "Học tập"
+  },
+  "干净": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "感冒": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "刚才": {
+   "tp": "Thời gian"
+  },
+  "根据": {
+   "syn": [
+    "按照"
+   ]
+  },
+  "更": {
+   "tp": "Phó từ mức độ"
+  },
+  "公斤": {
+   "tp": "Số đếm & đo lường"
+  },
+  "公里": {
+   "tp": "Số đếm & đo lường"
+  },
+  "故事": {
+   "tp": "Giải trí & thể thao"
+  },
+  "刮风": {
+   "tp": "Thời tiết"
+  },
+  "关": {
+   "tp": "Hành động với đồ vật",
+   "ant": [
+    "开"
+   ]
+  },
+  "国家": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "果汁": {
+   "tp": "Đồ uống"
+  },
+  "害怕": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "担心"
+   ]
+  },
+  "黑板": {
+   "tp": "Học tập"
+  },
+  "花": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "画": {
+   "tp": "Giải trí & thể thao"
+  },
+  "环境": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "换": {
+   "tp": "Hành động với đồ vật"
+  },
+  "黄": {
+   "tp": "Màu sắc"
+  },
+  "活动": {
+   "tp": "Giải trí & thể thao"
+  },
+  "或者": {
+   "tp": "Liên từ & từ nối"
+  },
+  "记得": {
+   "tp": "Suy nghĩ & nhận thức",
+   "ant": [
+    "忘记"
+   ]
+  },
+  "季节": {
+   "tp": "Thời gian"
+  },
+  "简单": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "复杂"
+   ],
+   "syn": [
+    "容易"
+   ]
+  },
+  "讲": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "脚": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "教": {
+   "tp": "Học tập"
+  },
+  "节日": {
+   "tp": "Thời gian"
+  },
+  "结束": {
+   "ant": [
+    "开始"
+   ]
+  },
+  "解决": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "借": {
+   "tp": "Hành động với đồ vật"
+  },
+  "经常": {
+   "tp": "Phó từ tần suất & thời điểm",
+   "syn": [
+    "总是"
+   ]
+  },
+  "经理": {
+   "tp": "Công việc"
+  },
+  "句子": {
+   "tp": "Học tập"
+  },
+  "渴": {
+   "tp": "Đồ uống"
+  },
+  "可爱": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "课": {
+   "tp": "Học tập"
+  },
+  "哭": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "筷子": {
+   "tp": "Ăn uống"
+  },
+  "老": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "新",
+    "年轻"
+   ]
+  },
+  "离开": {
+   "tp": "Di chuyển",
+   "ant": [
+    "到"
+   ]
+  },
+  "礼物": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "历史": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "脸": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "练习": {
+   "tp": "Học tập"
+  },
+  "了解": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "理解",
+    "懂"
+   ]
+  },
+  "楼": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "绿": {
+   "tp": "Màu sắc"
+  },
+  "马上": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "满意": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "失望"
+   ]
+  },
+  "帽子": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "明白": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "懂",
+    "理解"
+   ]
+  },
+  "拿": {
+   "tp": "Hành động với đồ vật",
+   "ant": [
+    "放"
+   ]
+  },
+  "奶奶": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "难": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "容易"
+   ]
+  },
+  "难过": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "高兴",
+    "快乐"
+   ]
+  },
+  "年轻": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "老"
+   ]
+  },
+  "鸟": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "努力": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "懒惰"
+   ]
+  },
+  "爬山": {
+   "tp": "Giải trí & thể thao"
+  },
+  "盘子": {
+   "tp": "Ăn uống"
+  },
+  "胖": {
+   "tp": "Cơ thể & sức khỏe",
+   "ant": [
+    "瘦"
+   ]
+  },
+  "皮鞋": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "啤酒": {
+   "tp": "Đồ uống"
+  },
+  "普通话": {
+   "tp": "Học tập"
+  },
+  "其实": {
+   "tp": "Liên từ & từ nối"
+  },
+  "请假": {
+   "tp": "Công việc"
+  },
+  "热情": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "认为": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "觉得"
+   ]
+  },
+  "容易": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "难"
+   ],
+   "syn": [
+    "简单"
+   ]
+  },
+  "伞": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "上网": {
+   "tp": "Công nghệ & mạng"
+  },
+  "声音": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "瘦": {
+   "tp": "Cơ thể & sức khỏe",
+   "ant": [
+    "胖"
+   ]
+  },
+  "树": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "刷牙": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "司机": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "虽然": {
+   "tp": "Liên từ & từ nối"
+  },
+  "太阳": {
+   "tp": "Thời tiết"
+  },
+  "特别": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "格外"
+   ]
+  },
+  "疼": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "甜": {
+   "tp": "Ăn uống"
+  },
+  "同事": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "头发": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "图书馆": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "腿": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "完成": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "碗": {
+   "tp": "Ăn uống"
+  },
+  "忘记": {
+   "tp": "Suy nghĩ & nhận thức",
+   "ant": [
+    "记得"
+   ]
+  },
+  "卫生间": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "文化": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "洗澡": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "相信": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "信任"
+   ]
+  },
+  "香蕉": {
+   "tp": "Ăn uống"
+  },
+  "小心": {
+   "syn": [
+    "注意",
+    "慎重"
+   ]
+  },
+  "新闻": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "消息"
+   ]
+  },
+  "兴趣": {
+   "tp": "Giải trí & thể thao"
+  },
+  "需要": {
+   "syn": [
+    "需求"
+   ]
+  },
+  "眼镜": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "一定": {
+   "syn": [
+    "肯定"
+   ]
+  },
+  "音乐": {
+   "tp": "Giải trí & thể thao"
+  },
+  "邮局": {
+   "tp": "Địa điểm & nhà cửa"
+  },
+  "又": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "越来越": {
+   "tp": "Phó từ mức độ"
+  },
+  "早": {
+   "ant": [
+    "迟到"
+   ]
+  },
+  "照片": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "着急": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "冷静"
+   ],
+   "syn": [
+    "担心"
+   ]
+  },
+  "整理": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "中间": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "重要": {
+   "tp": "Tính chất & trạng thái",
+   "syn": [
+    "关键"
+   ]
+  },
+  "周末": {
+   "tp": "Thời gian"
+  },
+  "注意": {
+   "syn": [
+    "小心"
+   ]
+  },
+  "自己": {
+   "tp": "Đại từ"
+  },
+  "总是": {
+   "tp": "Phó từ tần suất & thời điểm",
+   "syn": [
+    "经常"
+   ]
+  },
+  "最近": {
+   "tp": "Thời gian"
+  },
+  "左边": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "按照": {
+   "syn": [
+    "根据"
+   ]
+  },
+  "保护": {
+   "syn": [
+    "爱护"
+   ]
+  },
+  "抱歉": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "对不起"
+   ]
+  },
+  "倍": {
+   "tp": "Số đếm & đo lường"
+  },
+  "比较": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "相对"
+   ]
+  },
+  "毕业": {
+   "tp": "Học tập"
+  },
+  "表达": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "部分": {
+   "ant": [
+    "整体"
+   ]
+  },
+  "参观": {
+   "tp": "Giải trí & thể thao"
+  },
+  "尝": {
+   "tp": "Ăn uống"
+  },
+  "成功": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "失败"
+   ]
+  },
+  "吃惊": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "出发": {
+   "tp": "Di chuyển"
+  },
+  "传统": {
+   "tp": "Văn hóa & lịch sử",
+   "ant": [
+    "现代"
+   ]
+  },
+  "此外": {
+   "tp": "Liên từ & từ nối"
+  },
+  "打折": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "大概": {
+   "syn": [
+    "估计"
+   ]
+  },
+  "当时": {
+   "tp": "Thời gian"
+  },
+  "道理": {
+   "tp": "Triết lý & giá trị"
+  },
+  "地球": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "调查": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "独立": {
+   "ant": [
+    "依靠"
+   ]
+  },
+  "发展": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "法律": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "翻译": {
+   "tp": "Học tập"
+  },
+  "反对": {
+   "ant": [
+    "支持"
+   ]
+  },
+  "方法": {
+   "syn": [
+    "办法"
+   ]
+  },
+  "方向": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "放弃": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "坚持"
+   ]
+  },
+  "否则": {
+   "tp": "Liên từ & từ nối"
+  },
+  "父母": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "复杂": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "简单"
+   ]
+  },
+  "改变": {
+   "tp": "Thay đổi & phát triển",
+   "syn": [
+    "变化"
+   ]
+  },
+  "感情": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "工资": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "购物": {
+   "tp": "Mua bán & kinh tế",
+   "syn": [
+    "买"
+   ]
+  },
+  "估计": {
+   "syn": [
+    "大概"
+   ]
+  },
+  "鼓励": {
+   "syn": [
+    "激励"
+   ]
+  },
+  "顾客": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "关键": {
+   "syn": [
+    "重要",
+    "核心"
+   ]
+  },
+  "规定": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "好处": {
+   "syn": [
+    "优点"
+   ]
+  },
+  "后悔": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "忽然": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "互联网": {
+   "tp": "Công nghệ & mạng"
+  },
+  "即使": {
+   "tp": "Liên từ & từ nối"
+  },
+  "技术": {
+   "tp": "Công nghệ & mạng"
+  },
+  "价格": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "坚持": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "放弃"
+   ]
+  },
+  "减少": {
+   "tp": "Thay đổi & phát triển",
+   "ant": [
+    "增加"
+   ]
+  },
+  "交流": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "沟通"
+   ]
+  },
+  "教育": {
+   "tp": "Học tập"
+  },
+  "结果": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "尽管": {
+   "tp": "Liên từ & từ nối"
+  },
+  "经济": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "聚会": {
+   "tp": "Giải trí & thể thao"
+  },
+  "看法": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "观点",
+    "意见"
+   ]
+  },
+  "考虑": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "思考"
+   ]
+  },
+  "科学": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "可惜": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "遗憾"
+   ]
+  },
+  "肯定": {
+   "ant": [
+    "否定"
+   ],
+   "syn": [
+    "一定"
+   ]
+  },
+  "空气": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "困难": {
+   "tp": "Thành công & nỗ lực",
+   "syn": [
+    "困境"
+   ]
+  },
+  "来自": {
+   "tp": "Di chuyển"
+  },
+  "联系": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "满": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "美丽": {
+   "syn": [
+    "漂亮"
+   ]
+  },
+  "密码": {
+   "tp": "Công nghệ & mạng"
+  },
+  "目的": {
+   "syn": [
+    "目标"
+   ]
+  },
+  "难道": {
+   "tp": "Từ để hỏi"
+  },
+  "批评": {
+   "tp": "Giao tiếp & lời nói",
+   "ant": [
+    "称赞"
+   ]
+  },
+  "亲戚": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "取得": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "失去"
+   ],
+   "syn": [
+    "达到"
+   ]
+  },
+  "热闹": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "安静"
+   ]
+  },
+  "人口": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "商量": {
+   "syn": [
+    "讨论"
+   ]
+  },
+  "社会": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "甚至": {
+   "tp": "Liên từ & từ nối"
+  },
+  "失败": {
+   "tp": "Thành công & nỗ lực",
+   "ant": [
+    "成功"
+   ]
+  },
+  "失望": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "满意"
+   ]
+  },
+  "说明": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "思考": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "考虑"
+   ]
+  },
+  "讨论": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "商量",
+    "探讨"
+   ]
+  },
+  "提高": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "通知": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "完全": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "彻底"
+   ]
+  },
+  "网络": {
+   "tp": "Công nghệ & mạng"
+  },
+  "危险": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "未来": {
+   "tp": "Thời gian"
+  },
+  "现代": {
+   "tp": "Văn hóa & lịch sử",
+   "ant": [
+    "传统"
+   ]
+  },
+  "消息": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "信息",
+    "新闻"
+   ]
+  },
+  "心情": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "情绪"
+   ]
+  },
+  "信任": {
+   "syn": [
+    "相信"
+   ]
+  },
+  "信息": {
+   "tp": "Công nghệ & mạng",
+   "syn": [
+    "消息"
+   ]
+  },
+  "幸福": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "性格": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "也许": {
+   "syn": [
+    "可能"
+   ]
+  },
+  "以后": {
+   "tp": "Thời gian",
+   "ant": [
+    "以前"
+   ]
+  },
+  "以前": {
+   "tp": "Thời gian",
+   "ant": [
+    "以后"
+   ]
+  },
+  "以为": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "意见": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "观点",
+    "看法"
+   ]
+  },
+  "一直": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "优点": {
+   "syn": [
+    "好处"
+   ]
+  },
+  "语言": {
+   "tp": "Học tập"
+  },
+  "增加": {
+   "tp": "Thay đổi & phát triển",
+   "ant": [
+    "减少"
+   ],
+   "syn": [
+    "增长"
+   ]
+  },
+  "政府": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "中文": {
+   "tp": "Học tập"
+  },
+  "周围": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "自然": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "作业": {
+   "tp": "Học tập"
+  },
+  "爱护": {
+   "syn": [
+    "保护",
+    "爱惜"
+   ]
+  },
+  "爱惜": {
+   "syn": [
+    "爱护"
+   ]
+  },
+  "安慰": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "安装": {
+   "tp": "Đồ vật & thiết bị"
+  },
+  "暗": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "光明"
+   ]
+  },
+  "熬夜": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "摆": {
+   "tp": "Hành động với đồ vật"
+  },
+  "办理": {
+   "tp": "Công việc"
+  },
+  "傍晚": {
+   "tp": "Thời gian"
+  },
+  "保持": {
+   "tp": "Hành động với đồ vật"
+  },
+  "保存": {
+   "tp": "Hành động với đồ vật"
+  },
+  "报告": {
+   "tp": "Công việc"
+  },
+  "本质": {
+   "ant": [
+    "表面"
+   ],
+   "syn": [
+    "实质"
+   ]
+  },
+  "比例": {
+   "tp": "Số đếm & đo lường"
+  },
+  "毕竟": {
+   "tp": "Liên từ & từ nối"
+  },
+  "编辑": {
+   "tp": "Công việc"
+  },
+  "辩论": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "表面": {
+   "ant": [
+    "本质"
+   ]
+  },
+  "冰激凌": {
+   "tp": "Ăn uống"
+  },
+  "博士": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "不断": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "惭愧": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "曾经": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "长途": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "彻底": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "完全"
+   ]
+  },
+  "称赞": {
+   "tp": "Giao tiếp & lời nói",
+   "ant": [
+    "批评"
+   ]
+  },
+  "承认": {
+   "ant": [
+    "否认"
+   ]
+  },
+  "诚实": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "虚伪"
+   ]
+  },
+  "出口": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "促进": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "达到": {
+   "tp": "Thành công & nỗ lực",
+   "syn": [
+    "实现",
+    "取得"
+   ]
+  },
+  "打扰": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "大气": {
+   "tp": "Thời tiết"
+  },
+  "担任": {
+   "tp": "Công việc"
+  },
+  "登记": {
+   "tp": "Công việc"
+  },
+  "点击": {
+   "tp": "Công nghệ & mạng"
+  },
+  "端": {
+   "tp": "Hành động với đồ vật"
+  },
+  "方案": {
+   "syn": [
+    "计划"
+   ]
+  },
+  "分析": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "否定": {
+   "ant": [
+    "肯定"
+   ]
+  },
+  "付出": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "感激": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "谢谢"
+   ]
+  },
+  "港口": {
+   "tp": "Phương tiện & giao thông"
+  },
+  "格外": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "特别"
+   ]
+  },
+  "根本": {
+   "tp": "Phó từ mức độ"
+  },
+  "公平": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "沟通": {
+   "tp": "Giao tiếp & lời nói",
+   "syn": [
+    "交流"
+   ]
+  },
+  "孤独": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "观察": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "观点": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "看法",
+    "意见"
+   ]
+  },
+  "管理": {
+   "tp": "Công việc"
+  },
+  "光明": {
+   "tp": "Tính chất & trạng thái",
+   "ant": [
+    "暗"
+   ]
+  },
+  "果断": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "过分": {
+   "tp": "Phó từ mức độ"
+  },
+  "行业": {
+   "tp": "Công việc"
+  },
+  "合同": {
+   "tp": "Công việc"
+  },
+  "核心": {
+   "syn": [
+    "关键"
+   ]
+  },
+  "恨": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "爱"
+   ]
+  },
+  "后果": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "机构": {
+   "tp": "Công việc"
+  },
+  "机器": {
+   "tp": "Đồ vật & thiết bị",
+   "syn": [
+    "设备"
+   ]
+  },
+  "极端": {
+   "tp": "Phó từ mức độ"
+  },
+  "计划": {
+   "syn": [
+    "方案"
+   ]
+  },
+  "价值": {
+   "tp": "Mua bán & kinh tế"
+  },
+  "将来": {
+   "tp": "Thời gian"
+  },
+  "交际": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "紧张": {
+   "tp": "Cảm xúc & tâm trạng",
+   "ant": [
+    "从容"
+   ]
+  },
+  "进步": {
+   "tp": "Thay đổi & phát triển",
+   "ant": [
+    "退步"
+   ]
+  },
+  "开发": {
+   "tp": "Công nghệ & mạng"
+  },
+  "开心": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "高兴",
+    "快乐"
+   ]
+  },
+  "宽": {
+   "tp": "Tính chất & trạng thái"
+  },
+  "困惑": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "扩大": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "劳动": {
+   "tp": "Công việc"
+  },
+  "理解": {
+   "tp": "Suy nghĩ & nhận thức",
+   "syn": [
+    "了解",
+    "明白"
+   ]
+  },
+  "领导": {
+   "tp": "Công việc"
+  },
+  "论文": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "逻辑": {
+   "tp": "Triết lý & giá trị"
+  },
+  "迷茫": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "敏感": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "目标": {
+   "syn": [
+    "目的"
+   ]
+  },
+  "耐心": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "内部": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "能源": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "品质": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "气候": {
+   "tp": "Thời tiết"
+  },
+  "强调": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "情绪": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "心情"
+   ]
+  },
+  "权利": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "热爱": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "人才": {
+   "tp": "Công việc"
+  },
+  "人类": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "任务": {
+   "tp": "Công việc"
+  },
+  "如今": {
+   "tp": "Thời gian"
+  },
+  "散步": {
+   "tp": "Sinh hoạt hằng ngày"
+  },
+  "稍微": {
+   "tp": "Phó từ mức độ"
+  },
+  "设备": {
+   "tp": "Đồ vật & thiết bị",
+   "syn": [
+    "机器"
+   ]
+  },
+  "失去": {
+   "ant": [
+    "取得"
+   ]
+  },
+  "时代": {
+   "tp": "Thời gian"
+  },
+  "时刻": {
+   "tp": "Thời gian"
+  },
+  "实现": {
+   "tp": "Thành công & nỗ lực",
+   "syn": [
+    "达到"
+   ]
+  },
+  "收获": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "说服": {
+   "tp": "Giao tiếp & lời nói"
+  },
+  "丝绸": {
+   "tp": "Quần áo & phụ kiện"
+  },
+  "素质": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "随时": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "探索": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "天然": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "调整": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "同情": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "推广": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "晚期": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "位于": {
+   "tp": "Phương hướng & vị trí"
+  },
+  "文明": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "无论": {
+   "tp": "Liên từ & từ nối"
+  },
+  "相处": {
+   "tp": "Gia đình & quan hệ"
+  },
+  "相对": {
+   "tp": "Phó từ mức độ",
+   "syn": [
+    "比较"
+   ]
+  },
+  "虚心": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "需求": {
+   "tp": "Mua bán & kinh tế",
+   "syn": [
+    "需要"
+   ]
+  },
+  "研究": {
+   "tp": "Nghiên cứu & khoa học"
+  },
+  "一旦": {
+   "tp": "Liên từ & từ nối"
+  },
+  "依靠": {
+   "ant": [
+    "独立"
+   ]
+  },
+  "遗憾": {
+   "tp": "Cảm xúc & tâm trạng",
+   "syn": [
+    "可惜"
+   ]
+  },
+  "以往": {
+   "tp": "Thời gian"
+  },
+  "因此": {
+   "tp": "Liên từ & từ nối",
+   "syn": [
+    "所以"
+   ]
+  },
+  "营养": {
+   "tp": "Ăn uống"
+  },
+  "预防": {
+   "tp": "Cơ thể & sức khỏe"
+  },
+  "原则": {
+   "tp": "Triết lý & giá trị"
+  },
+  "责任": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "增长": {
+   "tp": "Mua bán & kinh tế",
+   "syn": [
+    "增加"
+   ]
+  },
+  "整体": {
+   "ant": [
+    "部分"
+   ]
+  },
+  "支持": {
+   "ant": [
+    "反对"
+   ]
+  },
+  "制度": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "逐渐": {
+   "tp": "Phó từ tần suất & thời điểm"
+  },
+  "专业": {
+   "tp": "Học tập"
+  },
+  "资源": {
+   "tp": "Thiên nhiên & động vật"
+  },
+  "自信": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "自由": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "哀愁": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "辩证": {
+   "tp": "Triết lý & giá trị"
+  },
+  "成就": {
+   "tp": "Thành công & nỗ lực",
+   "syn": [
+    "成绩"
+   ]
+  },
+  "创新": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "从容": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "紧张"
+   ]
+  },
+  "繁荣": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "反思": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "否认": {
+   "ant": [
+    "承认"
+   ]
+  },
+  "腐败": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "感慨": {
+   "tp": "Cảm xúc & tâm trạng"
+  },
+  "固执": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "惯例": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "机遇": {
+   "tp": "Thành công & nỗ lực"
+  },
+  "激励": {
+   "syn": [
+    "鼓励"
+   ]
+  },
+  "坚定": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "境界": {
+   "tp": "Triết lý & giá trị"
+  },
+  "开拓": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "慷慨": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "困境": {
+   "tp": "Thành công & nỗ lực",
+   "syn": [
+    "困难"
+   ]
+  },
+  "扩展": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "懒惰": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "努力"
+   ]
+  },
+  "冷静": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "着急"
+   ],
+   "syn": [
+    "平静"
+   ]
+  },
+  "理念": {
+   "tp": "Triết lý & giá trị"
+  },
+  "立场": {
+   "tp": "Triết lý & giá trị"
+  },
+  "良心": {
+   "tp": "Triết lý & giá trị"
+  },
+  "领悟": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "平静": {
+   "syn": [
+    "安静",
+    "冷静",
+    "恬静"
+   ]
+  },
+  "人文": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "儒家": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "慎重": {
+   "syn": [
+    "小心"
+   ]
+  },
+  "升华": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "实质": {
+   "syn": [
+    "本质"
+   ]
+  },
+  "探讨": {
+   "tp": "Nghiên cứu & khoa học",
+   "syn": [
+    "讨论"
+   ]
+  },
+  "淘汰": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "体悟": {
+   "tp": "Suy nghĩ & nhận thức"
+  },
+  "恬静": {
+   "syn": [
+    "安静",
+    "平静"
+   ]
+  },
+  "退步": {
+   "tp": "Thay đổi & phát triển",
+   "ant": [
+    "进步"
+   ]
+  },
+  "完善": {
+   "tp": "Thay đổi & phát triển"
+  },
+  "务必": {
+   "syn": [
+    "必须"
+   ]
+  },
+  "虚伪": {
+   "tp": "Tính cách & phẩm chất",
+   "ant": [
+    "诚实"
+   ]
+  },
+  "言论": {
+   "tp": "Xã hội & pháp luật"
+  },
+  "遗产": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "意志": {
+   "tp": "Triết lý & giá trị"
+  },
+  "执着": {
+   "tp": "Tính cách & phẩm chất"
+  },
+  "智慧": {
+   "tp": "Triết lý & giá trị"
+  },
+  "中庸": {
+   "tp": "Văn hóa & lịch sử"
+  },
+  "尊严": {
+   "tp": "Triết lý & giá trị"
+  },
+  "尊重": {
+   "tp": "Triết lý & giá trị"
+  }
+ }
+}
