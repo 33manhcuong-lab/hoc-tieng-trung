@@ -6,7 +6,7 @@
   <title>Chinese Learning Studio – Học Tiếng Trung</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
-:root{color-scheme:light;--bg1:#eef6ff;--bg2:#d7e8ff;--bg:#eaf3ff;--ink:#0b1f3f;--soft:#566c8c;--glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.85);--surface:var(--glass);--line:rgba(112,160,226,.3);--primary:#2563eb;--primary-ink:#fff;--accent:#0891b2;--ok:#0e9f6e;--okbg:rgba(14,159,110,.13);--bad:#e5484d;--badbg:rgba(229,72,77,.12);--sh:0 12px 36px -14px rgba(37,99,235,.3),inset 0 1px 0 rgba(255,255,255,.9);--grad:linear-gradient(135deg,#2563eb 0%,#38bdf8 100%);--glow:rgba(37,99,235,.34);--spot:rgba(96,165,250,.26);--hsk1:#ef5b6b;--hsk2:#f59e42;--hsk3:#2fbf8f;--hsk4:#3b82f6;--hsk5:#8b5cf6;--hsk6:#64748b;--xuong:#0e9fb3;--r:18px;--red:var(--primary);--gold:var(--accent);--paper:var(--bg);--mist:var(--line);--white:var(--surface)}
+:root{color-scheme:light;--bg1:#eef6ff;--bg2:#d7e8ff;--bg:#eaf3ff;--ink:#0b1f3f;--soft:#566c8c;--glass:rgba(255,255,255,.58);--glass2:rgba(255,255,255,.85);--surface:var(--glass);--line:rgba(112,160,226,.3);--primary:#2563eb;--primary-ink:#fff;--accent:#0891b2;--ok:#0e9f6e;--okbg:rgba(14,159,110,.13);--bad:#e5484d;--badbg:rgba(229,72,77,.12);--sh:0 12px 36px -14px rgba(37,99,235,.3),inset 0 1px 0 rgba(255,255,255,.9);--grad:linear-gradient(135deg,#2563eb 0%,#38bdf8 100%);--glow:rgba(37,99,235,.34);--spot:rgba(96,165,250,.26);--hsk1:#ef5b6b;--hsk2:#f59e42;--hsk3:#2fbf8f;--hsk4:#3b82f6;--hsk5:#8b5cf6;--hsk6:#64748b;--xuong:#0e9fb3;--finance:#8b5cf6;--r:18px;--red:var(--primary);--gold:var(--accent);--paper:var(--bg);--mist:var(--line);--white:var(--surface)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg1:#050b1c;--bg2:#0a1a3a;--bg:#07122b;--ink:#e6f0ff;--soft:#8fa6c8;--glass:rgba(18,36,76,.52);--glass2:rgba(26,52,104,.72);--line:rgba(130,175,255,.22);--primary:#5b9dff;--primary-ink:#041029;--accent:#22d3ee;--ok:#34d399;--okbg:rgba(52,211,153,.15);--bad:#ff7a85;--badbg:rgba(255,122,133,.15);--sh:0 16px 40px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(160,200,255,.14);--grad:linear-gradient(135deg,#4f8cff 0%,#22d3ee 100%);--glow:rgba(91,157,255,.42);--spot:rgba(91,157,255,.22)}}
 :root[data-theme=dark]{color-scheme:dark;--bg1:#050b1c;--bg2:#0a1a3a;--bg:#07122b;--ink:#e6f0ff;--soft:#8fa6c8;--glass:rgba(18,36,76,.52);--glass2:rgba(26,52,104,.72);--line:rgba(130,175,255,.22);--primary:#5b9dff;--primary-ink:#041029;--accent:#22d3ee;--ok:#34d399;--okbg:rgba(52,211,153,.15);--bad:#ff7a85;--badbg:rgba(255,122,133,.15);--sh:0 16px 40px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(160,200,255,.14);--grad:linear-gradient(135deg,#4f8cff 0%,#22d3ee 100%);--glow:rgba(91,157,255,.42);--spot:rgba(91,157,255,.22)}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -54,7 +54,7 @@ h2{font-size:1.05rem;font-weight:600;margin-bottom:14px}
 .ftab{padding:7px 16px;border-radius:999px;cursor:pointer;font:500 .82rem "Be Vietnam Pro",sans-serif;color:var(--soft);transition:all .2s}
 .ftab:hover{color:var(--ink);border-color:var(--primary)}
 .ftab.on{color:#fff;border-color:transparent;box-shadow:0 6px 16px -6px var(--glow)}
-.ftab[data-l=all].on{background:var(--grad)}.ftab[data-l=hsk1].on{background:var(--hsk1)}.ftab[data-l=hsk2].on{background:var(--hsk2)}.ftab[data-l=hsk3].on{background:var(--hsk3)}.ftab[data-l=hsk4].on{background:var(--hsk4)}.ftab[data-l=hsk5].on{background:var(--hsk5)}.ftab[data-l=hsk6].on{background:var(--hsk6)}.ftab[data-l=xuong].on{background:var(--xuong)}
+.ftab[data-l=all].on{background:var(--grad)}.ftab[data-l=hsk1].on{background:var(--hsk1)}.ftab[data-l=hsk2].on{background:var(--hsk2)}.ftab[data-l=hsk3].on{background:var(--hsk3)}.ftab[data-l=hsk4].on{background:var(--hsk4)}.ftab[data-l=hsk5].on{background:var(--hsk5)}.ftab[data-l=hsk6].on{background:var(--hsk6)}.ftab[data-l=xuong].on{background:var(--xuong)}.ftab[data-l=taichinh].on{background:var(--finance)}
 .search-wrap{position:relative;margin-bottom:16px}
 .search-wrap input{width:100%;padding:14px 18px 14px 46px;border-radius:16px;color:var(--ink);font:400 .94rem "Be Vietnam Pro",sans-serif;outline:none}
 .search-wrap::before{content:"🔍";position:absolute;left:17px;top:50%;transform:translateY(-50%);z-index:1}
@@ -65,7 +65,7 @@ h2{font-size:1.05rem;font-weight:600;margin-bottom:14px}
 .card:hover{transform:translateY(-5px);border-color:var(--primary);box-shadow:0 20px 36px -18px var(--glow),inset 0 1px 0 #fff}
 .card:has(.editor:not([hidden])){grid-column:span 2}
 .card .lv{font-size:.64rem;font-weight:700;padding:2px 10px;border-radius:999px;display:inline-block;margin-bottom:10px;color:#fff;letter-spacing:.04em}
-.lv-hsk1{background:var(--hsk1)}.lv-hsk2{background:var(--hsk2)}.lv-hsk3{background:var(--hsk3)}.lv-hsk4{background:var(--hsk4)}.lv-hsk5{background:var(--hsk5)}.lv-hsk6{background:var(--hsk6)}.lv-xuong{background:var(--xuong)}
+.lv-hsk1{background:var(--hsk1)}.lv-hsk2{background:var(--hsk2)}.lv-hsk3{background:var(--hsk3)}.lv-hsk4{background:var(--hsk4)}.lv-hsk5{background:var(--hsk5)}.lv-hsk6{background:var(--hsk6)}.lv-xuong{background:var(--xuong)}.lv-taichinh{background:var(--finance)}
 .card .back{display:none}.card.flipped .front{display:none}.card.flipped .back{display:block;animation:flip .4s cubic-bezier(.2,.8,.3,1)}
 .hanzi{font-family:"Noto Serif SC",serif;font-size:2.3rem;line-height:1.1}
 .pinyin{font-size:.8rem;color:var(--accent);margin:6px 0 2px;font-weight:500}
@@ -147,7 +147,7 @@ html.no-pinyin .pinyin,html.no-pinyin .quiz-pinyin,html.no-pinyin .example-pin{d
 .card-grid .card{animation:cardIn .5s cubic-bezier(.2,.7,.2,1) both}.card-grid.no-anim .card{animation:none}
 .section.active .hsk-card,.section.active .info-card,.section.active .goal-card{animation:cardIn .55s cubic-bezier(.2,.7,.2,1) both}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.card-grid .card:nth-child(24n+1){animation-delay:0ms}.card-grid .card:nth-child(24n+2){animation-delay:22ms}.card-grid .card:nth-child(24n+3){animation-delay:44ms}.card-grid .card:nth-child(24n+4){animation-delay:66ms}.card-grid .card:nth-child(24n+5){animation-delay:88ms}.card-grid .card:nth-child(24n+6){animation-delay:110ms}.card-grid .card:nth-child(24n+7){animation-delay:132ms}.card-grid .card:nth-child(24n+8){animation-delay:154ms}.card-grid .card:nth-child(24n+9){animation-delay:176ms}.card-grid .card:nth-child(24n+10){animation-delay:198ms}.card-grid .card:nth-child(24n+11){animation-delay:220ms}.card-grid .card:nth-child(24n+12){animation-delay:242ms}.card-grid .card:nth-child(24n+13){animation-delay:264ms}.card-grid .card:nth-child(24n+14){animation-delay:286ms}.card-grid .card:nth-child(24n+15){animation-delay:308ms}.card-grid .card:nth-child(24n+16){animation-delay:330ms}.card-grid .card:nth-child(24n+17){animation-delay:352ms}.card-grid .card:nth-child(24n+18){animation-delay:374ms}.card-grid .card:nth-child(24n+19){animation-delay:396ms}.card-grid .card:nth-child(24n+20){animation-delay:418ms}.card-grid .card:nth-child(24n+21){animation-delay:440ms}.card-grid .card:nth-child(24n+22){animation-delay:462ms}.card-grid .card:nth-child(24n+23){animation-delay:484ms}.card-grid .card:nth-child(24n+24){animation-delay:506ms}.hsk-overview>*:nth-child(1){animation-delay:55ms!important}.info-grid>*:nth-child(1){animation-delay:65ms!important}.hsk-overview>*:nth-child(2){animation-delay:110ms!important}.info-grid>*:nth-child(2){animation-delay:130ms!important}.hsk-overview>*:nth-child(3){animation-delay:165ms!important}.info-grid>*:nth-child(3){animation-delay:195ms!important}.hsk-overview>*:nth-child(4){animation-delay:220ms!important}.info-grid>*:nth-child(4){animation-delay:260ms!important}.hsk-overview>*:nth-child(5){animation-delay:275ms!important}.info-grid>*:nth-child(5){animation-delay:325ms!important}.hsk-overview>*:nth-child(6){animation-delay:330ms!important}.info-grid>*:nth-child(6){animation-delay:390ms!important}.hsk-overview>*:nth-child(7){animation-delay:385ms!important}.info-grid>*:nth-child(7){animation-delay:455ms!important}.hsk-overview>*:nth-child(8){animation-delay:440ms!important}.info-grid>*:nth-child(8){animation-delay:520ms!important}.hsk-card[data-home-level=hsk1]{background:linear-gradient(135deg,#ef5b6b,#f98ba0)!important}.hsk-card[data-home-level=hsk2]{background:linear-gradient(135deg,#f59e42,#fbc65e)!important}.hsk-card[data-home-level=hsk3]{background:linear-gradient(135deg,#2fbf8f,#5ee0b5)!important}.hsk-card[data-home-level=hsk4]{background:linear-gradient(135deg,#3b82f6,#60c4ff)!important}.hsk-card[data-home-level=hsk5]{background:linear-gradient(135deg,#8b5cf6,#b794fa)!important}.hsk-card[data-home-level=hsk6]{background:linear-gradient(135deg,#64748b,#94a3b8)!important}.hsk-card[data-home-level=xuong]{background:linear-gradient(135deg,#0e9fb3,#34d4c8)!important}
+.card-grid .card:nth-child(24n+1){animation-delay:0ms}.card-grid .card:nth-child(24n+2){animation-delay:22ms}.card-grid .card:nth-child(24n+3){animation-delay:44ms}.card-grid .card:nth-child(24n+4){animation-delay:66ms}.card-grid .card:nth-child(24n+5){animation-delay:88ms}.card-grid .card:nth-child(24n+6){animation-delay:110ms}.card-grid .card:nth-child(24n+7){animation-delay:132ms}.card-grid .card:nth-child(24n+8){animation-delay:154ms}.card-grid .card:nth-child(24n+9){animation-delay:176ms}.card-grid .card:nth-child(24n+10){animation-delay:198ms}.card-grid .card:nth-child(24n+11){animation-delay:220ms}.card-grid .card:nth-child(24n+12){animation-delay:242ms}.card-grid .card:nth-child(24n+13){animation-delay:264ms}.card-grid .card:nth-child(24n+14){animation-delay:286ms}.card-grid .card:nth-child(24n+15){animation-delay:308ms}.card-grid .card:nth-child(24n+16){animation-delay:330ms}.card-grid .card:nth-child(24n+17){animation-delay:352ms}.card-grid .card:nth-child(24n+18){animation-delay:374ms}.card-grid .card:nth-child(24n+19){animation-delay:396ms}.card-grid .card:nth-child(24n+20){animation-delay:418ms}.card-grid .card:nth-child(24n+21){animation-delay:440ms}.card-grid .card:nth-child(24n+22){animation-delay:462ms}.card-grid .card:nth-child(24n+23){animation-delay:484ms}.card-grid .card:nth-child(24n+24){animation-delay:506ms}.hsk-overview>*:nth-child(1){animation-delay:55ms!important}.info-grid>*:nth-child(1){animation-delay:65ms!important}.hsk-overview>*:nth-child(2){animation-delay:110ms!important}.info-grid>*:nth-child(2){animation-delay:130ms!important}.hsk-overview>*:nth-child(3){animation-delay:165ms!important}.info-grid>*:nth-child(3){animation-delay:195ms!important}.hsk-overview>*:nth-child(4){animation-delay:220ms!important}.info-grid>*:nth-child(4){animation-delay:260ms!important}.hsk-overview>*:nth-child(5){animation-delay:275ms!important}.info-grid>*:nth-child(5){animation-delay:325ms!important}.hsk-overview>*:nth-child(6){animation-delay:330ms!important}.info-grid>*:nth-child(6){animation-delay:390ms!important}.hsk-overview>*:nth-child(7){animation-delay:385ms!important}.info-grid>*:nth-child(7){animation-delay:455ms!important}.hsk-overview>*:nth-child(8){animation-delay:440ms!important}.info-grid>*:nth-child(8){animation-delay:520ms!important}.hsk-card[data-home-level=hsk1]{background:linear-gradient(135deg,#ef5b6b,#f98ba0)!important}.hsk-card[data-home-level=hsk2]{background:linear-gradient(135deg,#f59e42,#fbc65e)!important}.hsk-card[data-home-level=hsk3]{background:linear-gradient(135deg,#2fbf8f,#5ee0b5)!important}.hsk-card[data-home-level=hsk4]{background:linear-gradient(135deg,#3b82f6,#60c4ff)!important}.hsk-card[data-home-level=hsk5]{background:linear-gradient(135deg,#8b5cf6,#b794fa)!important}.hsk-card[data-home-level=hsk6]{background:linear-gradient(135deg,#64748b,#94a3b8)!important}.hsk-card[data-home-level=xuong]{background:linear-gradient(135deg,#0e9fb3,#34d4c8)!important}.hsk-card[data-home-level=taichinh]{background:linear-gradient(135deg,#7c3aed,#a78bfa)!important}
 body{padding:22px 18px 34px}
 .shell{max-width:1500px;margin:0 auto;display:grid;grid-template-columns:240px minmax(0,1fr);border-radius:36px;padding:14px;background:var(--glass);border:1px solid var(--line);box-shadow:0 40px 90px -40px rgba(11,31,63,.55),inset 0 1px 0 rgba(255,255,255,.7);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);min-height:calc(100vh - 56px)}
 .shell[data-page=home]{grid-template-columns:240px minmax(0,1fr) 310px}
@@ -427,6 +427,12 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
       <div class="lv-bar" title="Tỷ lệ từ đã đưa vào ôn tập"><i id="prog7"></i></div><b class="lv-pct" id="pct7">0%</b>
       <span class="btn btn-outline lv-go">Học</span>
     </div>
+    <div class="hsk-card" role="button" tabindex="0" data-home-level="taichinh" aria-label="Mở từ vựng Tài chính" style="--c:var(--finance)">
+      <span class="lv-ico">财</span>
+      <div><h3>Tài chính</h3><p><span class="cnt" id="cnt8">—</span> · Ngân hàng, đầu tư, kế toán, tiền tệ</p></div>
+      <div class="lv-bar" title="Tỷ lệ từ đã đưa vào ôn tập"><i id="prog8"></i></div><b class="lv-pct" id="pct8">0%</b>
+      <span class="btn btn-outline lv-go">Học</span>
+    </div>
   </div>
   <div class="info-grid">
     <div class="info-card" role="button" tabindex="0" data-home-action="typing"><div class="ic">✍️</div><strong>Luyện gõ chữ Hán</strong><span>Nhìn nghĩa tiếng Việt, gõ chữ Hán và tự động chuyển từ</span></div>
@@ -442,7 +448,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
 <!-- VOCAB -->
 <div class="section" id="vocab">
   <h1>Từ Vựng HSK</h1>
-  <p class="sub">Bộ thẻ lật bao gồm HSK 1–6. Chọn cấp độ HSK 5 hoặc HSK 6 để học riêng, hoặc chọn Tất cả để xem toàn bộ từ vựng. Nhấn thẻ để xem nghĩa, Hán Việt và ví dụ (nếu có).</p>
+  <p class="sub">Bộ thẻ lật bao gồm HSK 1–6, Công xưởng và Tài chính. Chọn cấp độ HSK 5 hoặc HSK 6 để học riêng, hoặc chọn Tất cả để xem toàn bộ từ vựng. Nhấn thẻ để xem nghĩa, Hán Việt và ví dụ (nếu có).</p>
   <div class="search-wrap"><input type="text" id="search-input" placeholder="Tìm chữ Hán hoặc nghĩa... ví dụ: 你好 hoặc xin chào" oninput="filterCards()"></div>
   <div class="filter-bar">
     <button class="ftab on" data-l="all" onclick="setLevel('all')">Tất cả</button>
@@ -453,6 +459,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <button class="ftab" data-l="hsk5" onclick="setLevel('hsk5')">HSK 5</button>
     <button class="ftab" data-l="hsk6" onclick="setLevel('hsk6')">HSK 6</button>
     <button class="ftab" data-l="xuong" onclick="setLevel('xuong')">Công xưởng</button>
+    <button class="ftab" data-l="taichinh" onclick="setLevel('taichinh')">Tài chính</button>
   </div>
   <div class="stats">
     <div class="stat-chip">Hiển thị: <strong id="showing-count">0</strong> từ</div>
@@ -480,6 +487,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <button class="ftab" data-l="hsk5" onclick="setQuizLevel('hsk5')">HSK 5</button>
     <button class="ftab" data-l="hsk6" onclick="setQuizLevel('hsk6')">HSK 6</button>
     <button class="ftab" data-l="xuong" onclick="setQuizLevel('xuong')">Công xưởng</button>
+    <button class="ftab" data-l="taichinh" onclick="setQuizLevel('taichinh')">Tài chính</button>
   </div>
   <div class="quiz-box" id="quiz-setup">
     <h2>Cài đặt trước khi làm bài</h2>
@@ -487,7 +495,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <label class="qs-row">Số giây mỗi câu <input type="number" id="qs-secs" min="3" max="120" value="10" onchange="readQuizSettings()"></label>
     <button class="btn" id="qs-start" onclick="startQuiz()">Bắt đầu <kbd>Enter</kbd></button>
     <div class="qs-keys">
-      <kbd>0</kbd>–<kbd>7</kbd> hoặc <kbd>←</kbd> <kbd>→</kbd> chọn cấp độ (0 Tất cả, 1–6 HSK, 7 Công xưởng)<br>
+      <kbd>0</kbd>–<kbd>7</kbd> hoặc <kbd>←</kbd> <kbd>→</kbd> chọn cấp độ (0 Tất cả, 1–6 HSK, 7 Công xưởng, 8 Tài chính, 8 Tài chính)<br>
       <kbd>T</kbd> bật/tắt đếm ngược · <kbd>+</kbd> <kbd>-</kbd> đổi ±1 giây · <kbd>↑</kbd> <kbd>↓</kbd> đổi ±5 giây<br>
       Khi làm bài: <kbd>1</kbd>–<kbd>4</kbd> hoặc <kbd>A</kbd>–<kbd>D</kbd> chọn đáp án · <kbd>Enter</kbd> câu tiếp · <kbd>R</kbd> làm lại · <kbd>P</kbd> ẩn/hiện pinyin · <kbd>Esc</kbd> về cài đặt
     </div>
@@ -528,7 +536,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
   <div class="rv-add">
     <select id="rv-level" aria-label="Chọn cấp độ từ mới">
       <option value="all">Tất cả cấp độ</option><option value="hsk1">HSK 1</option><option value="hsk2">HSK 2</option>
-      <option value="hsk3">HSK 3</option><option value="hsk4">HSK 4</option><option value="hsk5">HSK 5</option><option value="hsk6">HSK 6</option><option value="xuong">Công xưởng</option>
+      <option value="hsk3">HSK 3</option><option value="hsk4">HSK 4</option><option value="hsk5">HSK 5</option><option value="hsk6">HSK 6</option><option value="xuong">Công xưởng</option><option value="taichinh">Tài chính</option>
     </select>
     <button class="btn btn-outline" onclick="addNewWords()">Thêm 10 từ mới</button>
   </div>
@@ -548,6 +556,7 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
     <button class="ftab" data-l="hsk5" onclick="setTypingLevel('hsk5')">HSK 5</button>
     <button class="ftab" data-l="hsk6" onclick="setTypingLevel('hsk6')">HSK 6</button>
     <button class="ftab" data-l="xuong" onclick="setTypingLevel('xuong')">Công xưởng</button>
+    <button class="ftab" data-l="taichinh" onclick="setTypingLevel('taichinh')">Tài chính</button>
   </div>
   <div class="typing-stats">
     <div class="stat-chip">Đúng: <strong id="typing-correct">0</strong></div>
@@ -704,8 +713,8 @@ function goPage(p){ flippedSet.clear(); document.getElementById("card-grid").cla
 // ── QUIZ ──
 let qLevel="all", qScore=0, qTotal=0, qAnswered=false, qPool=[], qCurrent=null;
 
-const lvName = l => l === "xuong" ? "CÔNG XƯỞNG" : l.toUpperCase();
-const LV_COLORS = {xuong:"#0F766E",hsk1:"#E5484D",hsk2:"#F08A24",hsk3:"#30A46C",hsk4:"#0091FF",hsk5:"#8E4EC6",hsk6:"#5B6B85"};
+const lvName = l => l === "xuong" ? "CÔNG XƯỞNG" : l === "taichinh" ? "TÀI CHÍNH" : l.toUpperCase();
+const LV_COLORS = {taichinh:"#7C3AED",xuong:"#0F766E",hsk1:"#E5484D",hsk2:"#F08A24",hsk3:"#30A46C",hsk4:"#0091FF",hsk5:"#8E4EC6",hsk6:"#5B6B85"};
 
 function setQuizLevel(l){
   qLevel=l;
@@ -1005,7 +1014,7 @@ function toggleQuizPinyin(){
 // ── QUIZ: ĐẾM NGƯỢC & PHÍM TẮT ──
 let qTimerOn=false, qSecs=10, qPlaying=false, qTick=null, qDeadline=0, qAutoTimer=null;
 try{ const t=JSON.parse(localStorage.getItem("hsk-quiz-timer")||"{}"); if(typeof t.on==="boolean") qTimerOn=t.on; if(t.secs>=3&&t.secs<=120) qSecs=t.secs; }catch(e){}
-const Q_LEVELS=["all","hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","xuong"];
+const Q_LEVELS=["all","hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","xuong","taichinh"];
 function quizSettingsUI(){
   const c=document.getElementById("qs-timer"), n=document.getElementById("qs-secs");
   c.checked=qTimerOn; n.value=qSecs; n.disabled=!qTimerOn;
@@ -1219,7 +1228,7 @@ document.addEventListener("pointermove",e=>{
 },{passive:true});
 
 // ── DASHBOARD: THỐNG KÊ, BIỂU ĐỒ, LỊCH, HỒ SƠ ──
-const PAGE_TITLES={home:"Trang chủ",vocab:"Từ vựng HSK",quiz:"Luyện tập Quiz",typing:"Luyện gõ chữ Hán",cluster:"Học theo cụm",review:"Ôn tập thông minh"};
+const PAGE_TITLES={home:"Trang chủ",vocab:"Từ vựng HSK & chuyên ngành",quiz:"Luyện tập Quiz",typing:"Luyện gõ chữ Hán",cluster:"Học theo cụm",review:"Ôn tập thông minh"};
 let HIST_KEY="hsk-history-v1"; let hist={}; try{ hist=JSON.parse(localStorage.getItem(HIST_KEY)||"{}"); }catch(e){}
 function dkey(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
 function dayVal(d,i){ return i===0?goalCount():(hist[dkey(d)]||0); }
@@ -1255,7 +1264,7 @@ function weekChart(){
   document.getElementById("week-total").textContent="Tổng: "+days.reduce((s,d)=>s+d.v,0)+" lượt";
 }
 function levelProgress(){
-  const L=["hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","xuong"], tot={}, lrn={};
+  const L=["hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","xuong","taichinh"], tot={}, lrn={};
   allWords.forEach(w=>{ tot[w.lvl]=(tot[w.lvl]||0)+1; if(srs[wk(w)]) lrn[w.lvl]=(lrn[w.lvl]||0)+1; });
   L.forEach((l,i)=>{
     const t=tot[l]||0, pc=t?Math.round((lrn[l]||0)/t*100):0;
@@ -1630,17 +1639,16 @@ function show(id){
   if(id==="typing") setTimeout(()=>document.getElementById("typing-input").focus(), 50);
 }
 
-// Tải dữ liệu trước khi khởi tạo danh sách và Quiz.
+// Toàn bộ từ vựng (HSK, Công xưởng, Tài chính) được nạp từ một kho JSON duy nhất: hsk-words.json.
 async function loadVocabulary(){
   const grid = document.getElementById("card-grid");
   try {
     const response = await fetch("./hsk-words.json", { cache: "no-cache" });
-    if(!response.ok) throw new Error(`HTTP ${response.status}`);
-
+    if(!response.ok) throw new Error(`Không tải được hsk-words.json: HTTP ${response.status}`);
     const data = await response.json();
-    const levels = ["hsk1", "hsk2", "hsk3", "hsk4", "hsk5", "hsk6", "xuong"];
+    const levels = ["hsk1", "hsk2", "hsk3", "hsk4", "hsk5", "hsk6", "xuong", "taichinh"];
     for(const level of levels){
-      if(!Array.isArray(data[level])) throw new Error(`Dữ liệu ${level} không hợp lệ`);
+      if(!Array.isArray(data[level])) throw new Error(`Dữ liệu ${level} không hợp lệ hoặc không tồn tại trong hsk-words.json`);
     }
 
     HSK = data;
@@ -1648,7 +1656,7 @@ async function loadVocabulary(){
     clByH = null;
     allWords = [];
 
-    // Nạp tường minh đủ 6 cấp độ để HSK5 và HSK6 luôn được đưa vào bộ thẻ lật.
+    // Nạp tường minh đủ 6 cấp độ HSK cùng Công xưởng và Tài chính.
     levels.forEach(level => {
       HSK[level].forEach(word => allWords.push({...word, lvl: level}));
     });
@@ -1662,7 +1670,7 @@ async function loadVocabulary(){
       const count = HSK[level].length;
       document.getElementById(`cnt${index + 1}`).textContent = `${count} từ`;
       const filterButton = document.querySelector(`.filter-bar .ftab[data-l="${level}"]`);
-      if(filterButton) filterButton.textContent = `${level === "xuong" ? "Công xưởng" : "HSK " + (index + 1)} (${count})`;
+      if(filterButton) filterButton.textContent = `${level === "xuong" ? "Công xưởng" : level === "taichinh" ? "Tài chính" : "HSK " + (index + 1)} (${count})`;
     });
     document.getElementById("total-word-count").textContent = allWords.length;
 
@@ -1671,8 +1679,8 @@ async function loadVocabulary(){
     resetQuiz();
     resetTyping();
   } catch(error) {
-    console.error("Không thể tải hsk-words.json:", error);
-    const message = "Không thể tải dữ liệu từ vựng (hsk-words.json). Hãy kiểm tra file JSON nằm cùng thư mục với index.html và tải trang qua máy chủ web.";
+    console.error("Không thể tải dữ liệu từ vựng:", error);
+    const message = "Không thể tải dữ liệu từ vựng. Hãy kiểm tra hsk-words.json có đủ các mục hsk1–hsk6, xuong và taichinh, đúng định dạng JSON và tải trang qua máy chủ web.";
     grid.innerHTML = `<div class="no-result">${message}</div>`;
     document.getElementById("showing-count").textContent = "0";
     document.getElementById("pager").innerHTML = "";

@@ -46652,6 +46652,694 @@
       "p": "shēnsù xìn",
       "v": "Thư khiếu nại",
       "hv": "thân tố tín"
+    },
+    {
+      "h": "变更管理",
+      "p": "biàngēng guǎnlǐ",
+      "v": "quản lý thay đổi",
+      "hv": "biến canh quản lý",
+      "ex": "我们需要建立MES变更管理流程。",
+      "exv": "Chúng ta cần thiết lập quy trình quản lý thay đổi MES。",
+      "exp": "Wǒmen xūyào jiànlì MES biàngēng guǎnlǐ liúchéng."
+    },
+    {
+      "h": "维护MES",
+      "p": "wéihù MES",
+      "v": "bảo trì/cập nhật MES",
+      "hv": "duy hộ",
+      "ex": "工程人员负责维护MES。",
+      "exv": "Nhân viên kỹ thuật phụ trách bảo trì MES.",
+      "exp": "Gōngchéng rényuán fùzé wéihù MES."
+    },
+    {
+      "h": "佐证",
+      "p": "zuǒzhèng",
+      "v": "bằng chứng, tài liệu chứng minh",
+      "hv": "tả chứng",
+      "ex": "请提供相关资料作为佐证。",
+      "exv": "Vui lòng cung cấp tài liệu liên quan làm bằng chứng.",
+      "exp": "Qǐng tígōng xiāngguān zīliào zuòwéi zuǒzhèng."
+    },
+    {
+      "h": "稽核",
+      "p": "jīhé",
+      "v": "đánh giá, kiểm tra/audit",
+      "hv": "kê hạch",
+      "ex": "品保部门需要稽核生产现场。",
+      "exv": "Bộ phận chất lượng cần audit hiện trường sản xuất.",
+      "exp": "Pǐnbǎo bùmén xūyào jīhé shēngchǎn xiànchǎng."
+    },
+    {
+      "h": "新产品合同评审单",
+      "p": "xīn chǎnpǐn hétóng píngshěn dān",
+      "v": "Phiếu đánh giá hợp đồng sản phẩm mới",
+      "hv": "tân sản phẩm hợp đồng bình thẩm đơn",
+      "ex": "请填写新产品合同评审单。",
+      "exv": "Vui lòng điền phiếu đánh giá hợp đồng sản phẩm mới.",
+      "exp": "Qǐng tiánxiě xīn chǎnpǐn hétóng píngshěn dān."
+    },
+    {
+      "h": "主管审批",
+      "p": "zhǔguǎn shěnpī",
+      "v": "chủ quản phê duyệt",
+      "hv": "chủ quản thẩm phê",
+      "ex": "维护内容需要主管审批。",
+      "exv": "Nội dung bảo trì cần chủ quản phê duyệt.",
+      "exp": "Wéihù nèiróng xūyào zhǔguǎn shěnpī."
+    },
+    {
+      "h": "指派任务",
+      "p": "zhǐpài rènwu",
+      "v": "phân công nhiệm vụ",
+      "hv": "chỉ phái nhậm vụ",
+      "ex": "工程主管指派任务给产品工程师。",
+      "exv": "Chủ quản kỹ thuật phân công nhiệm vụ cho kỹ sư sản phẩm.",
+      "exp": "Gōngchéng zhǔguǎn zhǐpài rènwu gěi chǎnpǐn gōngchéngshī."
+    },
+    {
+      "h": "零件图纸",
+      "p": "língjiàn túzhǐ",
+      "v": "bản vẽ linh kiện",
+      "hv": "linh kiện đồ chỉ",
+      "ex": "产品工程师需要上传零件图纸。",
+      "exv": "Kỹ sư sản phẩm cần tải lên bản vẽ linh kiện.",
+      "exp": "Chǎnpǐn gōngchéngshī xūyào shàngchuán língjiàn túzhǐ."
+    },
+    {
+      "h": "图面",
+      "p": "túmiàn",
+      "v": "bản vẽ, mặt bản vẽ",
+      "hv": "đồ diện",
+      "ex": "确认料号及图面是否为最新版本。",
+      "exv": "Xác nhận mã liệu và bản vẽ có phải phiên bản mới nhất không.",
+      "exp": "Quèrèn liàohào jí túmiàn shìfǒu wéi zuìxīn bǎnběn."
+    },
+    {
+      "h": "建立BOM",
+      "p": "jiànlì BOM",
+      "v": "thiết lập BOM",
+      "hv": "kiến lập",
+      "ex": "按照越南自制要求建立BOM。",
+      "exv": "Thiết lập BOM theo yêu cầu tự sản xuất tại Việt Nam.",
+      "exp": "Ànzhào Yuènán zìzhì yāoqiú jiànlì BOM."
+    },
+    {
+      "h": "旋转速度",
+      "p": "xuánzhuǎn sùdù",
+      "v": "tốc độ xoay",
+      "hv": "旋 chuyển tốc độ",
+      "ex": "请根据产品要求调整旋转速度。",
+      "exv": "Vui lòng điều chỉnh tốc độ xoay theo yêu cầu sản phẩm.",
+      "exp": "Qǐng gēnjù chǎnpǐn yāoqiú tiáozhěng xuánzhuǎn sùdù."
+    },
+    {
+      "h": "右压轮待机距离",
+      "p": "yòu yālún dàijī jùlí",
+      "v": "khoảng cách chờ của bánh ép bên phải",
+      "hv": "hữu áp luân đãi cơ cự ly",
+      "ex": "检查右压轮待机距离的设定值。",
+      "exv": "Kiểm tra giá trị cài đặt khoảng cách chờ của bánh ép bên phải.",
+      "exp": "Jiǎnchá yòu yālún dàijī jùlí de shèdìng zhí."
+    },
+    {
+      "h": "烘管温度",
+      "p": "hōngguǎn wēndù",
+      "v": "nhiệt độ gia nhiệt ống",
+      "hv": "hong quản ôn độ",
+      "ex": "烘管温度需要按照参数设定。",
+      "exv": "Nhiệt độ gia nhiệt ống cần được cài đặt theo thông số.",
+      "exp": "Hōngguǎn wēndù xūyào ànzhào cānshù shèdìng."
+    },
+    {
+      "h": "Z轴参数",
+      "p": "Z zhóu cānshù",
+      "v": "thông số trục Z",
+      "hv": "trục Z tham số",
+      "ex": "请确认Z轴参数是否正确。",
+      "exv": "Vui lòng xác nhận thông số trục Z có chính xác không.",
+      "exp": "Qǐng quèrèn Z zhóu cānshù shìfǒu zhèngquè."
+    },
+    {
+      "h": "烘管速度参数",
+      "p": "hōngguǎn sùdù cānshù",
+      "v": "thông số tốc độ gia nhiệt ống",
+      "hv": "hong quản tốc độ tham số",
+      "ex": "调整烘管速度参数。",
+      "exv": "Điều chỉnh thông số tốc độ gia nhiệt ống.",
+      "exp": "Tiáozhěng hōngguǎn sùdù cānshù."
+    },
+    {
+      "h": "空跑速度参数",
+      "p": "kōngpǎo sùdù cānshù",
+      "v": "thông số tốc độ chạy không",
+      "hv": "không bào tốc độ tham số",
+      "ex": "设定空跑速度参数后进行测试。",
+      "exv": "Sau khi cài đặt thông số tốc độ chạy không thì tiến hành kiểm tra.",
+      "exp": "Shèdìng kōngpǎo sùdù cānshù hòu jìnxíng cèshì."
+    },
+    {
+      "h": "载台",
+      "p": "zàitái",
+      "v": "bàn/ bệ đặt sản phẩm",
+      "hv": "tải đài",
+      "ex": "将治具放在机器载台上。",
+      "exv": "Đặt đồ gá lên bàn máy.",
+      "exp": "Jiāng zhìjù fàng zài jīqì zàitái shàng."
+    },
+    {
+      "h": "脚踏",
+      "p": "jiǎotà",
+      "v": "bàn đạp chân",
+      "hv": "cước đạp",
+      "ex": "踩下脚踏启动机器。",
+      "exv": "Đạp bàn đạp chân để khởi động máy.",
+      "exp": "Cǎi xià jiǎotà qǐdòng jīqì."
+    },
+    {
+      "h": "定期保养",
+      "p": "dìngqī bǎoyǎng",
+      "v": "bảo dưỡng định kỳ",
+      "hv": "định kỳ bảo dưỡng",
+      "ex": "机器需要定期保养。",
+      "exv": "Máy móc cần được bảo dưỡng định kỳ.",
+      "exp": "Jīqì xūyào dìngqī bǎoyǎng."
+    },
+    {
+      "h": "部件",
+      "p": "bùjiàn",
+      "v": "bộ phận, linh kiện",
+      "hv": "bộ kiện",
+      "ex": "检查设备各部件是否正常。",
+      "exv": "Kiểm tra các bộ phận của thiết bị có bình thường không.",
+      "exp": "Jiǎnchá shèbèi gè bùjiàn shìfǒu zhèngcháng."
+    },
+    {
+      "h": "松动",
+      "p": "sōngdòng",
+      "v": "bị lỏng, lỏng lẻo",
+      "hv": "tùng động",
+      "ex": "检查螺丝是否松动。",
+      "exv": "Kiểm tra ốc vít có bị lỏng không.",
+      "exp": "Jiǎnchá luósī shìfǒu sōngdòng."
+    },
+    {
+      "h": "及时上报",
+      "p": "jíshí shàngbào",
+      "v": "kịp thời báo cáo",
+      "hv": "cập thời thượng báo",
+      "ex": "发现异常要及时上报。",
+      "exv": "Khi phát hiện bất thường phải kịp thời báo cáo.",
+      "exp": "Fāxiàn yìcháng yào jíshí shàngbào."
+    },
+    {
+      "h": "焊膏",
+      "p": "hàngāo",
+      "v": "kem hàn",
+      "hv": "hàn cao",
+      "ex": "焊膏的使用量需要进行管控。",
+      "exv": "Lượng kem hàn sử dụng cần được kiểm soát.",
+      "exp": "Hàngāo de shǐyòngliàng xūyào jìnxíng guǎnkòng."
+    },
+    {
+      "h": "张力",
+      "p": "zhānglì",
+      "v": "lực căng, độ căng",
+      "hv": "trương lực",
+      "ex": "使用张力计测量钢网张力。",
+      "exv": "Sử dụng máy đo lực căng để đo độ căng lưới thép.",
+      "exp": "Shǐyòng zhānglìjì cèliáng gāngwǎng zhānglì."
+    },
+    {
+      "h": "刮刀速度",
+      "p": "guādāo sùdù",
+      "v": "tốc độ dao gạt",
+      "hv": "quát đao tốc độ",
+      "ex": "调整刮刀速度以保证印刷效果。",
+      "exv": "Điều chỉnh tốc độ dao gạt để đảm bảo hiệu quả in.",
+      "exp": "Tiáozhěng guādāo sùdù yǐ bǎozhèng yìnshuā xiàoguǒ."
+    },
+    {
+      "h": "区块",
+      "p": "qūkuài",
+      "v": "khối, khu vực, block",
+      "hv": "khu khối",
+      "ex": "请检查流程图中的区块。",
+      "exv": "Vui lòng kiểm tra các khối trong lưu đồ.",
+      "exp": "Qǐng jiǎnchá liúchéngtú zhōng de qūkuài."
+    },
+    {
+      "h": "拼接",
+      "p": "pīnjiē",
+      "v": "ghép nối",
+      "hv": "bính tiếp",
+      "ex": "将两段资料拼接在一起。",
+      "exv": "Ghép hai phần tài liệu lại với nhau.",
+      "exp": "Jiāng liǎng duàn zīliào pīnjiē zài yìqǐ."
+    },
+    {
+      "h": "拼装",
+      "p": "pīnzhuāng",
+      "v": "lắp ráp, ghép thành bộ",
+      "hv": "bính trang",
+      "ex": "按照作业指导书进行拼装。",
+      "exv": "Tiến hành lắp ráp theo hướng dẫn công việc.",
+      "exp": "Ànzhào zuòyè zhǐdǎoshū jìnxíng pīnzhuāng."
+    }
+  ],
+  "taichinh": [
+    {
+      "h": "会计",
+      "p": "kuàijì",
+      "v": "Kế toán",
+      "hv": "hội kế",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "财务",
+      "p": "cáiwù",
+      "v": "Tài vụ, tài chính",
+      "hv": "tài vụ",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "会计员",
+      "p": "kuàijìyuán",
+      "v": "Nhân viên kế toán",
+      "hv": "hội kế viên",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "财务主管",
+      "p": "cáiwù zhǔguǎn",
+      "v": "Chủ quản tài vụ",
+      "hv": "tài vụ chủ quản",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "财务经理",
+      "p": "cáiwù jīnglǐ",
+      "v": "Giám đốc tài chính",
+      "hv": "tài vụ kinh lý",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "出纳",
+      "p": "chūnà",
+      "v": "Thủ quỹ",
+      "hv": "xuất nạp",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "成本会计",
+      "p": "chéngběn kuàijì",
+      "v": "Kế toán giá thành",
+      "hv": "thành bản hội kế",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "总账会计",
+      "p": "zǒngzhàng kuàijì",
+      "v": "Kế toán tổng hợp",
+      "hv": "tổng trướng hội kế",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "税务会计",
+      "p": "shuìwù kuàijì",
+      "v": "Kế toán thuế",
+      "hv": "thuế vụ hội kế",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "审计",
+      "p": "shěnjì",
+      "v": "Kiểm toán",
+      "hv": "thẩm kế",
+      "note": "Nhóm: Chức vụ & bộ phận"
+    },
+    {
+      "h": "收入",
+      "p": "shōurù",
+      "v": "Thu nhập",
+      "hv": "thu nhập",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "支出",
+      "p": "zhīchū",
+      "v": "Chi phí, khoản chi",
+      "hv": "chi xuất",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "付款",
+      "p": "fùkuǎn",
+      "v": "Thanh toán",
+      "hv": "phó khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "收款",
+      "p": "shōukuǎn",
+      "v": "Thu tiền",
+      "hv": "thu khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "现金",
+      "p": "xiànjīn",
+      "v": "Tiền mặt",
+      "hv": "hiện kim",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "转账",
+      "p": "zhuǎnzhàng",
+      "v": "Chuyển khoản",
+      "hv": "chuyển trướng",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "余额",
+      "p": "yú'é",
+      "v": "Số dư",
+      "hv": "dư ngạch",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "欠款",
+      "p": "qiànkuǎn",
+      "v": "Khoản nợ",
+      "hv": "khiếm khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "退款",
+      "p": "tuìkuǎn",
+      "v": "Hoàn tiền",
+      "hv": "thoái khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "报销",
+      "p": "bàoxiāo",
+      "v": "Thanh toán chi phí",
+      "hv": "báo tiêu",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "预付款",
+      "p": "yùfùkuǎn",
+      "v": "Tiền trả trước",
+      "hv": "dự phó khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "应付款",
+      "p": "yīngfùkuǎn",
+      "v": "Khoản phải trả",
+      "hv": "ứng phó khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "应收款",
+      "p": "yīngshōukuǎn",
+      "v": "Khoản phải thu",
+      "hv": "ứng thu khoản",
+      "note": "Nhóm: Thu chi & thanh toán"
+    },
+    {
+      "h": "发票",
+      "p": "fāpiào",
+      "v": "Hóa đơn",
+      "hv": "phát phiếu",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "电子发票",
+      "p": "diànzǐ fāpiào",
+      "v": "Hóa đơn điện tử",
+      "hv": "điện tử phát phiếu",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "收据",
+      "p": "shōujù",
+      "v": "Biên lai",
+      "hv": "thu cứ",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "凭证",
+      "p": "píngzhèng",
+      "v": "Chứng từ",
+      "hv": "bằng chứng",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "原始凭证",
+      "p": "yuánshǐ píngzhèng",
+      "v": "Chứng từ gốc",
+      "hv": "nguyên thủy bằng chứng",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "记账凭证",
+      "p": "jìzhàng píngzhèng",
+      "v": "Chứng từ kế toán",
+      "hv": "ký trướng bằng chứng",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "对账单",
+      "p": "duìzhàngdān",
+      "v": "Bảng đối chiếu công nợ",
+      "hv": "đối trướng đơn",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "合同",
+      "p": "hétong",
+      "v": "Hợp đồng",
+      "hv": "hợp đồng",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "付款申请",
+      "p": "fùkuǎn shēnqǐng",
+      "v": "Đề nghị thanh toán",
+      "hv": "phó khoản thân thỉnh",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "报销单",
+      "p": "bàoxiāodān",
+      "v": "Phiếu thanh toán chi phí",
+      "hv": "báo tiêu đơn",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "盖章",
+      "p": "gàizhāng",
+      "v": "Đóng dấu",
+      "hv": "cái chương",
+      "note": "Nhóm: Hóa đơn & chứng từ"
+    },
+    {
+      "h": "库存",
+      "p": "kùcún",
+      "v": "Tồn kho",
+      "hv": "khố tồn",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "盘点",
+      "p": "pándiǎn",
+      "v": "Kiểm kê",
+      "hv": "bàn điểm",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "库存差异",
+      "p": "kùcún chāyì",
+      "v": "Chênh lệch tồn kho",
+      "hv": "khố tồn sai dị",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "入库",
+      "p": "rùkù",
+      "v": "Nhập kho",
+      "hv": "nhập khố",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "出库",
+      "p": "chūkù",
+      "v": "Xuất kho",
+      "hv": "xuất khố",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "原材料",
+      "p": "yuán cáiliào",
+      "v": "Nguyên vật liệu",
+      "hv": "nguyên tài liệu",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "辅料",
+      "p": "fǔliào",
+      "v": "Vật liệu phụ",
+      "hv": "phụ liệu",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "半成品",
+      "p": "bànchéngpǐn",
+      "v": "Bán thành phẩm",
+      "hv": "bán thành phẩm",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "成品",
+      "p": "chéngpǐn",
+      "v": "Thành phẩm",
+      "hv": "thành phẩm",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "库存金额",
+      "p": "kùcún jīn'é",
+      "v": "Giá trị tồn kho",
+      "hv": "khố tồn kim ngạch",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "成本",
+      "p": "chéngběn",
+      "v": "Giá thành, chi phí",
+      "hv": "thành bản",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "单价",
+      "p": "dānjià",
+      "v": "Đơn giá",
+      "hv": "đơn giá",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "总金额",
+      "p": "zǒng jīn'é",
+      "v": "Tổng số tiền",
+      "hv": "tổng kim ngạch",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "损耗",
+      "p": "sǔnhào",
+      "v": "Hao hụt",
+      "hv": "tổn hao",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "报废",
+      "p": "bàofèi",
+      "v": "Báo phế",
+      "hv": "báo phế",
+      "note": "Nhóm: Kế toán kho & giá thành"
+    },
+    {
+      "h": "税务",
+      "p": "shuìwù",
+      "v": "Thuế vụ",
+      "hv": "thuế vụ",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "增值税",
+      "p": "zēngzhíshuì",
+      "v": "Thuế VAT",
+      "hv": "tăng trị thuế",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "企业所得税",
+      "p": "qǐyè suǒdéshuì",
+      "v": "Thuế thu nhập doanh nghiệp",
+      "hv": "xí nghiệp sở đắc thuế",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "纳税",
+      "p": "nàshuì",
+      "v": "Nộp thuế",
+      "hv": "nạp thuế",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "申报",
+      "p": "shēnbào",
+      "v": "Kê khai",
+      "hv": "thân báo",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "财务报表",
+      "p": "cáiwù bàobiǎo",
+      "v": "Báo cáo tài chính",
+      "hv": "tài vụ báo biểu",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "利润",
+      "p": "lìrùn",
+      "v": "Lợi nhuận",
+      "hv": "lợi nhuận",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "亏损",
+      "p": "kuīsǔn",
+      "v": "Thua lỗ",
+      "hv": "khuy tổn",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "资产",
+      "p": "zīchǎn",
+      "v": "Tài sản",
+      "hv": "tư sản",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "负债",
+      "p": "fùzhài",
+      "v": "Nợ phải trả",
+      "hv": "phụ trái",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "现金流",
+      "p": "xiànjīnliú",
+      "v": "Dòng tiền",
+      "hv": "hiện kim lưu",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "月结",
+      "p": "yuèjié",
+      "v": "Chốt sổ tháng",
+      "hv": "nguyệt kết",
+      "note": "Nhóm: Thuế & báo cáo"
+    },
+    {
+      "h": "年结",
+      "p": "niánjié",
+      "v": "Chốt sổ năm",
+      "hv": "niên kết",
+      "note": "Nhóm: Thuế & báo cáo"
     }
   ]
 }
