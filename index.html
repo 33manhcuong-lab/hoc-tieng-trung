@@ -313,6 +313,22 @@ body.unlocking .shell{animation:secIn .7s cubic-bezier(.2,.7,.2,1)}
 .cl-lv{display:inline-block;padding:2px 12px;border-radius:999px;color:#fff;font-size:.7rem;font-weight:600;margin-bottom:10px}
 .cl-bar select{max-width:100%}.cl-bar #cl-topic{max-width:230px}.cl-bar input{flex:1 1 160px}
 @media(max-width:860px){.shell,.shell[data-page=home]{grid-template-columns:minmax(0,1fr)}.shell>nav,.main,.nav-links{min-width:0}}
+
+/* ── TỐI ƯU HIỆU NĂNG (giảm tải GPU/RAM) ── */
+.ambient i{filter:none;animation:none;opacity:.35;background:radial-gradient(circle,currentColor 0%,transparent 70%)!important}
+.ambient i:nth-child(1){color:#60a5fa}
+.ambient i:nth-child(2){color:#22d3ee}
+.ambient i:nth-child(3){color:#818cf8}
+:root[data-theme=dark] .ambient i{opacity:.22}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ambient i{opacity:.22}}
+.card,.ftab,.pager button,.choice-btn,.stat-chip,.search-wrap input,.rv-add select,.q-timer-bar,.info-card,.goal-card,.edit-bar,.btn-outline,.quiz-box,.typing-box{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--glass2)}
+.shell{-webkit-backdrop-filter:none;backdrop-filter:none}
+.emo{filter:none}
+.ring-fg{filter:none}
+@keyframes secIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes loginIn{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+.card-grid .card{animation:none}
+.card{content-visibility:auto;contain-intrinsic-size:auto 150px}
 </style>
 </head>
 <body class="locked">
@@ -1220,12 +1236,20 @@ function movePill(){
 window.addEventListener("resize",movePill);
 if(document.fonts&&document.fonts.ready) document.fonts.ready.then(movePill);
 setTimeout(movePill,60);
-document.addEventListener("pointermove",e=>{
-  const t=e.target.closest&&e.target.closest(".card,.hsk-card,.info-card,.goal-card,.quiz-box");
-  if(!t) return;
-  const r=t.getBoundingClientRect();
-  t.style.setProperty("--mx",(e.clientX-r.left)+"px"); t.style.setProperty("--my",(e.clientY-r.top)+"px");
-},{passive:true});
+if(matchMedia("(hover:hover)").matches){
+  let raf=0, last=null;
+  document.addEventListener("pointermove",e=>{
+    last=e; if(raf) return;
+    raf=requestAnimationFrame(()=>{
+      raf=0;
+      const t=last.target.closest&&last.target.closest(".card,.hsk-card,.info-card,.goal-card,.quiz-box");
+      if(!t) return;
+      const r=t.getBoundingClientRect();
+      t.style.setProperty("--mx",(last.clientX-r.left)+"px");
+      t.style.setProperty("--my",(last.clientY-r.top)+"px");
+    });
+  },{passive:true});
+}
 
 // ── DASHBOARD: THỐNG KÊ, BIỂU ĐỒ, LỊCH, HỒ SƠ ──
 const PAGE_TITLES={home:"Trang chủ",vocab:"Từ vựng HSK & chuyên ngành",quiz:"Luyện tập Quiz",typing:"Luyện gõ chữ Hán",cluster:"Học theo cụm",review:"Ôn tập thông minh"};
