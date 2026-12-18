@@ -46904,6 +46904,348 @@
       "ex": "按照作业指导书进行拼装。",
       "exv": "Tiến hành lắp ráp theo hướng dẫn công việc.",
       "exp": "Ànzhào zuòyè zhǐdǎoshū jìnxíng pīnzhuāng."
+    },
+    {
+      "h": "校验",
+      "p": "jiàoyàn",
+      "v": "kiểm tra, xác nhận độ chính xác (thiết bị)",
+      "hv": "hiệu nghiệm",
+      "ex": "这台设备需要定期校验。",
+      "exv": "Thiết bị này cần được kiểm tra xác nhận định kỳ.",
+      "exp": "Zhè tái shèbèi xūyào dìngqī jiàoyàn."
+    },
+    {
+      "h": "会诊",
+      "p": "huìzhěn",
+      "v": "hội chẩn",
+      "hv": "hội chẩn",
+      "ex": "医生正在进行会诊。",
+      "exv": "Bác sĩ đang tiến hành hội chẩn.",
+      "exp": "Yīshēng zhèngzài jìnxíng huìzhěn."
+    },
+    {
+      "h": "贴铝箔",
+      "p": "tiē lǚbó",
+      "v": "dán lá nhôm",
+      "hv": "thiếp lữ bạc",
+      "ex": "按照图纸要求贴铝箔。",
+      "exv": "Dán lá nhôm theo yêu cầu bản vẽ.",
+      "exp": "Ànzhào túzhǐ yāoqiú tiē lǚbó."
+    },
+    {
+      "h": "吸管",
+      "p": "xīguǎn",
+      "v": "ống hút",
+      "hv": "hấp quản",
+      "ex": "请把吸管放在包装盒里。",
+      "exv": "Hãy đặt ống hút vào trong hộp đóng gói.",
+      "exp": "Qǐng bǎ xīguǎn fàng zài bāozhuāng hé lǐ."
+    },
+    {
+      "h": "海阳",
+      "p": "Hǎiyáng",
+      "v": "Hải Dương (địa danh/tên riêng)",
+      "hv": "hải dương",
+      "ex": "海阳是一个地名。",
+      "exv": "Hải Dương là một địa danh.",
+      "exp": "Hǎiyáng shì yí ge dì míng."
+    },
+    {
+      "h": "二维",
+      "p": "èrwéi",
+      "v": "hai chiều, 2D",
+      "hv": "nhị duy",
+      "ex": "这个设备可以读取二维信息。",
+      "exv": "Thiết bị này có thể đọc thông tin hai chiều.",
+      "exp": "Zhège shèbèi kěyǐ dúqǔ èrwéi xìnxī."
+    },
+    {
+      "h": "数据矩阵码",
+      "p": "shùjù jǔzhèn mǎ",
+      "v": "mã Data Matrix (mã ma trận dữ liệu)",
+      "hv": "số cứ cự trận mã",
+      "ex": "这个产品使用数据矩阵码进行追溯。",
+      "exv": "Sản phẩm này sử dụng mã Data Matrix để truy xuất nguồn gốc.",
+      "exp": "Zhège chǎnpǐn shǐyòng shùjù jǔzhèn mǎ jìnxíng zhuīsù."
+    },
+    {
+      "h": "合页",
+      "p": "héyè",
+      "v": "bản lề",
+      "hv": "hợp diệp",
+      "ex": "这个盖板使用合页连接。",
+      "exv": "Nắp này được liên kết bằng bản lề.",
+      "exp": "Zhège gàibǎn shǐyòng héyè liánjiē."
+    },
+    {
+      "h": "合页盖板",
+      "p": "héyè gàibǎn",
+      "v": "nắp che bản lề",
+      "hv": "hợp diệp cái bản",
+      "ex": "拆下右侧合页盖板。",
+      "exv": "Tháo nắp che bản lề bên phải.",
+      "exp": "Chāi xià yòucè héyè gàibǎn."
+    },
+    {
+      "h": "玻纤板",
+      "p": "bōxiānbǎn",
+      "v": "tấm sợi thủy tinh (tấm fiberglass)",
+      "hv": "pha tiêm bản",
+      "ex": "盖板的材质是3毫米玻纤板。",
+      "exv": "Vật liệu của nắp là tấm sợi thủy tinh dày 3 mm.",
+      "exp": "Gàibǎn de cáizhì shì sān háomǐ bōxiānbǎn."
+    },
+    {
+      "h": "磁吸",
+      "p": "cíxī",
+      "v": "hút bằng nam châm, kiểu hít nam châm",
+      "hv": "từ hấp",
+      "ex": "这个治具采用磁吸结构。",
+      "exv": "Đồ gá này sử dụng kết cấu hít nam châm.",
+      "exp": "Zhège zhìjù cǎiyòng cíxī jiégòu."
+    },
+    {
+      "h": "裁切机",
+      "p": "cáiqiējī",
+      "v": "máy cắt",
+      "hv": "tài thiết cơ",
+      "ex": "使用裁切机切断套管。",
+      "exv": "Sử dụng máy cắt để cắt ống bọc.",
+      "exp": "Shǐyòng cáiqiējī qiēduàn tàoguǎn."
+    },
+    {
+      "h": "方套",
+      "p": "fāngtào",
+      "v": "ống bọc vuông, bao vuông (theo ngữ cảnh)",
+      "hv": "phương sáo",
+      "ex": "将产品装入方套内。",
+      "exv": "Đặt sản phẩm vào trong ống bọc vuông.",
+      "exp": "Jiāng chǎnpǐn zhuāng rù fāngtào nèi."
+    },
+    {
+      "h": "装入",
+      "p": "zhuāngrù",
+      "v": "đặt vào, cho vào",
+      "hv": "trang nhập",
+      "ex": "将线材装入治具。",
+      "exv": "Đặt dây dẫn vào đồ gá.",
+      "exp": "Jiāng xiàncái zhuāng rù zhìjù."
+    },
+    {
+      "h": "芯线",
+      "p": "xīnxiàn",
+      "v": "lõi dây, sợi lõi",
+      "hv": "tâm tuyến",
+      "ex": "裁切时不能损伤芯线。",
+      "exv": "Khi cắt không được làm hỏng lõi dây.",
+      "exp": "Cáiqiē shí bù néng sǔnshāng xīnxiàn."
+    },
+    {
+      "h": "裁切刀口",
+      "p": "cáiqiē dāokǒu",
+      "v": "mép cắt, miệng dao cắt",
+      "hv": "tài thiết đao khẩu",
+      "ex": "裁切刀口必须保持平整。",
+      "exv": "Mép cắt phải được giữ phẳng.",
+      "exp": "Cáiqiē dāokǒu bìxū bǎochí píngzhěng."
+    },
+    {
+      "h": "毛边",
+      "p": "máobiān",
+      "v": "ba via, mép xơ/gờ thừa",
+      "hv": "mao biên",
+      "ex": "切口不能有毛边。",
+      "exv": "Mặt cắt không được có ba via.",
+      "exp": "Qiēkǒu bù néng yǒu máobiān."
+    },
+    {
+      "h": "切斜",
+      "p": "qiēxié",
+      "v": "cắt xéo, cắt nghiêng",
+      "hv": "thiết tà",
+      "ex": "套管不可切斜。",
+      "exv": "Ống bọc không được cắt xéo.",
+      "exp": "Tàoguǎn bùkě qiēxié."
+    },
+    {
+      "h": "歪斜",
+      "p": "wāixié",
+      "v": "nghiêng lệch, bị xiên",
+      "hv": "oai tà",
+      "ex": "端子不可歪斜。",
+      "exv": "Đầu cốt không được bị nghiêng lệch.",
+      "exp": "Duānzǐ bùkě wāixié."
+    },
+    {
+      "h": "错位",
+      "p": "cuòwèi",
+      "v": "lệch vị trí, sai lệch vị trí",
+      "hv": "thác vị",
+      "ex": "检查端子是否错位。",
+      "exv": "Kiểm tra đầu cốt có bị lệch vị trí hay không.",
+      "exp": "Jiǎnchá duānzǐ shìfǒu cuòwèi."
+    },
+    {
+      "h": "端子杯口错位",
+      "p": "duānzǐ bēikǒu cuòwèi",
+      "v": "miệng cốc đầu cốt bị lệch vị trí",
+      "hv": "đoan tử bôi khẩu thác vị",
+      "ex": "端子杯口不可错位。",
+      "exv": "Miệng cốc đầu cốt không được lệch vị trí.",
+      "exp": "Duānzǐ bēikǒu bùkě cuòwèi."
+    },
+    {
+      "h": "端子歪斜",
+      "p": "duānzǐ wāixié",
+      "v": "đầu cốt bị nghiêng lệch",
+      "hv": "đoan tử oai tà",
+      "ex": "端子歪斜会影响组装。",
+      "exv": "Đầu cốt bị nghiêng lệch sẽ ảnh hưởng đến lắp ráp.",
+      "exp": "Duānzǐ wāixié huì yǐngxiǎng zǔzhuāng."
+    },
+    {
+      "h": "备份文件",
+      "p": "bèifèn wénjiàn",
+      "v": "tệp sao lưu, file dự phòng",
+      "hv": "bị phân văn kiện",
+      "ex": "保存CAD文件时会自动生成备份文件。",
+      "exv": "Khi lưu file CAD, hệ thống sẽ tự động tạo tệp sao lưu.",
+      "exp": "Bǎocún CAD wénjiàn shí huì zìdòng shēngchéng bèifèn wénjiàn."
+    },
+    {
+      "h": "多段线",
+      "p": "duōduànxiàn",
+      "v": "đường đa đoạn (Polyline trong CAD)",
+      "hv": "đa đoạn tuyến",
+      "ex": "使用多段线连接这些线段。",
+      "exv": "Sử dụng Polyline để nối các đoạn thẳng này.",
+      "exp": "Shǐyòng duōduànxiàn liánjiē zhèxiē xiànduàn."
+    },
+    {
+      "h": "线段",
+      "p": "xiànduàn",
+      "v": "đoạn thẳng, đoạn tuyến",
+      "hv": "tuyến đoạn",
+      "ex": "把这两条线段连接起来。",
+      "exv": "Nối hai đoạn thẳng này lại.",
+      "exp": "Bǎ zhè liǎng tiáo xiànduàn liánjiē qǐlái."
+    },
+    {
+      "h": "折线",
+      "p": "zhéxiàn",
+      "v": "đường gấp khúc",
+      "hv": "chiết tuyến",
+      "ex": "这条折线有三个转折点。",
+      "exv": "Đường gấp khúc này có ba điểm chuyển hướng.",
+      "exp": "Zhè tiáo zhéxiàn yǒu sān ge zhuǎnzhé diǎn."
+    },
+    {
+      "h": "一维码",
+      "p": "yīwéimǎ",
+      "v": "mã vạch một chiều (1D)",
+      "hv": "nhất duy mã",
+      "ex": "产品标签上有一维码和二维码。",
+      "exv": "Trên nhãn sản phẩm có mã vạch 1D và mã QR.",
+      "exp": "Chǎnpǐn biāoqiān shàng yǒu yīwéimǎ hé èrwéimǎ."
+    },
+    {
+      "h": "旋转刀",
+      "p": "xuánzhuǎndāo",
+      "v": "dao xoay, dao cắt xoay",
+      "hv": "tuyền chuyển đao",
+      "ex": "使用旋转刀裁切线材。",
+      "exv": "Sử dụng dao xoay để cắt dây dẫn.",
+      "exp": "Shǐyòng xuánzhuǎndāo cáiqiē xiàncái."
+    },
+    {
+      "h": "刀片",
+      "p": "dāopiàn",
+      "v": "lưỡi dao",
+      "hv": "đao phiến",
+      "ex": "定期检查刀片是否磨损。",
+      "exv": "Định kỳ kiểm tra lưỡi dao có bị mòn hay không.",
+      "exp": "Dìngqī jiǎnchá dāopiàn shìfǒu mósǔn."
+    },
+    {
+      "h": "剥皮",
+      "p": "bōpí",
+      "v": "tuốt vỏ, bóc lớp vỏ dây",
+      "hv": "bác bì",
+      "ex": "剥皮长度必须符合图纸要求。",
+      "exv": "Chiều dài tuốt vỏ phải phù hợp với yêu cầu bản vẽ.",
+      "exp": "Bōpí chángdù bìxū fúhé túzhǐ yāoqiú."
+    },
+    {
+      "h": "末件",
+      "p": "mòjiàn",
+      "v": "sản phẩm cuối",
+      "hv": "mạt kiện",
+      "ex": "末件需要由FQC确认。",
+      "exv": "Sản phẩm cuối cần được FQC xác nhận.",
+      "exp": "Mòjiàn xūyào yóu FQC quèrèn."
+    },
+    {
+      "h": "新增",
+      "p": "xīnzēng",
+      "v": "bổ sung mới, thêm mới",
+      "hv": "tân tăng",
+      "ex": "新增料号需要维护MES资料。",
+      "exv": "Mã liệu mới được bổ sung cần cập nhật dữ liệu MES.",
+      "exp": "Xīnzēng liàohào xūyào wéihù MES zīliào."
+    },
+    {
+      "h": "工程变更",
+      "p": "gōngchéng biàngēng",
+      "v": "thay đổi kỹ thuật, thay đổi công trình",
+      "hv": "công trình biến canh",
+      "ex": "工程变更后需要更新SOP。",
+      "exv": "Sau khi có thay đổi kỹ thuật, cần cập nhật SOP.",
+      "exp": "Gōngchéng biàngēng hòu xūyào gēngxīn SOP."
+    },
+    {
+      "h": "变更通知单",
+      "p": "biàngēng tōngzhīdān",
+      "v": "phiếu thông báo thay đổi",
+      "hv": "biến canh thông tri đơn",
+      "ex": "收到变更通知单后，确认是否需要维护MES。",
+      "exv": "Sau khi nhận phiếu thông báo thay đổi, xác nhận có cần cập nhật MES hay không.",
+      "exp": "Shōudào biàngēng tōngzhīdān hòu, quèrèn shìfǒu xūyào wéihù MES."
+    },
+    {
+      "h": "单据",
+      "p": "dānjù",
+      "v": "chứng từ, phiếu, hồ sơ (trên hệ thống)",
+      "hv": "đơn cứ",
+      "ex": "新开立的单据需要按照流程处理。",
+      "exv": "Phiếu mới được tạo cần được xử lý theo quy trình.",
+      "exp": "Xīn kāilì de dānjù xūyào ànzhào liúchéng chǔlǐ."
+    },
+    {
+      "h": "有限公司",
+      "p": "yǒuxiàn gōngsī",
+      "v": "công ty trách nhiệm hữu hạn (Co., Ltd.)",
+      "hv": "hữu hạn công ty",
+      "ex": "这是一家有限公司。",
+      "exv": "Đây là một công ty trách nhiệm hữu hạn.",
+      "exp": "Zhè shì yì jiā yǒuxiàn gōngsī."
+    },
+    {
+      "h": "股份有限公司",
+      "p": "gǔfèn yǒuxiàn gōngsī",
+      "v": "công ty cổ phần",
+      "hv": "cổ phần hữu hạn công ty",
+      "ex": "这是一家股份有限公司。",
+      "exv": "Đây là một công ty cổ phần.",
+      "exp": "Zhè shì yì jiā gǔfèn yǒuxiàn gōngsī."
+    },
+    {
+      "h": "维护",
+      "p": "wéihù",
+      "v": "duy trì, cập nhật/quản lý dữ liệu (hệ thống)",
+      "hv": "duy hộ",
+      "ex": "相关人员负责维护MES资料。",
+      "exv": "Nhân viên liên quan chịu trách nhiệm cập nhật dữ liệu MES.",
+      "exp": "Xiāngguān rényuán fùzé wéihù MES zīliào."
     }
   ],
   "taichinh": [
